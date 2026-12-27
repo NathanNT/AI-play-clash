@@ -182,7 +182,7 @@ At the end, it prints the five levels and their intervals.
 
 ## The openings of our own examination
 
-Ten so far for networks, all listed here. The three in bold are on the home page. No score of the examination chose a player, a setting or a stopping point. The low score of our scripts in the Legend League (17 %) was, however, one of our reasons to improve them, on other villages, with a judgement made elsewhere than on the examination.
+Ten so far for networks, all listed here. The three in bold are on the home page. The rules that choose a player, a setting or a stopping point read other tests, on other villages. These scores were known when we changed what would follow a tie between two trainings, but there was no tie: see below. A third of the villages set aside for this examination is kept for a last confirmation, and no score has been taken there. The low score of our scripts in the Legend League (17 %) was, however, one of our reasons to improve them, on other villages, with a judgement made elsewhere than on the examination.
 
 | December 2026 | Who played | All five levels |
 |---|---|---:|
@@ -197,9 +197,12 @@ Ten so far for networks, all listed here. The three in bold are on the home page
 | 27 | **in reinforcement learning, after 300,996 attacks** | 54 % (52–57) |
 | 27 | **a second training with smaller steps, after 301,012 attacks** | 56 % (54–58) |
 
-- **Reinforcement learning has not proved a gain yet.** After 150,504 attacks, the main training stood 2.4 points above the finished copy (0.3 to 4.6). The next stage did not confirm it: no visible gap. Among several openings, one gap of this size can come from luck alone.
+- **The first training, with larger steps, has not shown a gain.** After 150,504 attacks, it stood 2.4 points above the finished copy (0.3 to 4.6). The next stage did not confirm it: no visible gap. Among several openings, one gap of this size can come from luck alone. This training has since stopped by itself, after 375,732 attacks, by a rule set before it started.
 - **The second training is 2.8 points above the finished copy** (0.8 to 4.9). It left from the network of 150,504 attacks, and shows no visible gain since (0.4 points, −1.6 to 2.3).
-- Another test, on other villages, decides which of the two goes on. On 27 December, we changed what happens if it ends in a tie: the better average goes on. The two scores above were known by then, and the rule does not use them.
+- **The second training also won a direct test**, on the evening of 27 December, at about 353,000 attacks each. On eight new draws of 2,476 attacks, on other villages, it takes three stars in 83.9 % of them, against 77.4 % for the first training and 80.2 % for the finished copy. It leads the first one in all eight draws, by 6.5 points overall (± 1.3), and the copy by 3.7 (± 1.2). Training goes on from it.
+- **What this test does not say.** It separates two networks, not two settings: each was trained once, and the first one was at a low point. It has no village above the army's level and no Legend League attack, so its scores do not compare with the table.
+- **The rule of this test was written before the second training began.** On 27 December, when the scores of the table were already known, we changed twice what would follow a tie, each time in favour of the second training. The second change came while the test was under way, before any result was read. As there was no tie, these changes played no part.
+- A third training is under way. We give no result for it here.
 - The two older networks had already learned half of these villages. The others had learned none.
 - Our scripts and a very simple attack played it too, several times, also to check that the same attack gives the same battle.
 - **The improved scripts played it once**, on 27 December: 59 % (57–62) in all, and 20 % (15–24) in the Legend League, where no gap with the old ones shows (2.5 points, −0.4 to 5.4). The home page keeps the old ones, which played the examples of our network.

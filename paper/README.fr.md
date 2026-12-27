@@ -2,7 +2,7 @@
 
 [English](README.md) · [Retour au projet](../README.fr.md)
 
-***Learning to Attack in Clash of Clans with Reinforcement Learning.*** « Apprendre à attaquer dans Clash of Clans par reinforcement learning ». Rapport technique, version du 27 décembre 2026, entraînement en cours.
+***Learning to Attack in Clash of Clans with Reinforcement Learning.*** « Apprendre à attaquer dans Clash of Clans par reinforcement learning ». Rapport technique, seconde version, 27 décembre 2026, entraînement en cours.
 
 **[Lire le PDF](paper.pdf)** (13 pages, en anglais). En voici l'essentiel en français.
 
@@ -30,22 +30,25 @@ Le simulateur charge le moteur de combat original du jeu, hors ligne, sans aucun
 
 <sub>2 048 attaques simulées, sur des villages que le réseau n'a jamais appris. Un seul essai chacune, sans répétition.</sub>
 
-- **À grands pas, aucun progrès n'est établi.**
-- **À petits pas, le réseau gagne 2,8 points sur la copie** (0,8 à 4,9). C'est un indice, pas une preuve : chaque réglage n'a été entraîné qu'une fois.
-- **Les scripts restent devant**, de 2,6 points (0,6 à 4,7).
+- **À grands pas, aucun progrès n'est établi.** Cet entraînement s'est ensuite arrêté de lui-même, après 375 732 combats, par une règle fixée avant le départ : une baisse vue deux fois à un seul niveau, l'HDV 5. Ce niveau ne compte que 48 attaques de suivi sur 2 476, et l'ensemble n'a presque pas bougé.
+- **À petits pas, le réseau gagne 2,8 points sur la copie** (0,8 à 4,9).
+- **Les petits pas gagnent aussi un test direct.** Vers 353 000 combats chacun, sur huit nouveaux tirages de 2 476 attaques dans d'autres villages jamais appris, ils font 83,9 % de trois étoiles, contre 77,4 % à grands pas et 80,2 % pour la copie. L'écart est de 6,5 points (± 1,3), et ils sont devant à chaque tirage.
+- **C'est un indice, pas une loi.** Chaque réglage n'a été entraîné qu'une fois, et l'entraînement à grands pas était dans un creux à ce moment-là. Ce creux n'explique pas tout : sur les 50 derniers lots en commun, il avait 4,9 points de retard en moyenne.
+- **Les scripts restent devant**, de 2,6 points (0,6 à 4,7). Leurs auteurs avaient vu 170 des 614 plans de l'examen, ce qui a pu les aider.
 
 ## Ce que nous en retenons
 
 Quatre choses semblent compter. C'est une hypothèse de travail.
 
 - **Des exemples bons et variés**, pour ne pas avoir à tout découvrir.
-- **De petits pas** : une attaque seule doit beaucoup à la chance.
+- **De petits pas** : une attaque seule doit beaucoup à la chance. Une seule comparaison le montre pour l'instant.
 - **Beaucoup d'essais**, une fois les deux premières en place.
-- **Bien mesurer** : à grands pas, le réseau semblait en avance de 2,4 points après 150 504 combats, et de 0,8 seulement après 300 996.
+- **Bien mesurer** : à grands pas, le réseau semblait en avance de 2,4 points après 150 504 combats, et de 0,8 seulement après 300 996. Ensuite, nos contrôles rapides n'ont pas vu sa baisse.
 
 ## Ce qui n'est pas encore établi
 
-- Les petits pas sont-ils vraiment meilleurs, et le gain va-t-il durer ?
+- Les petits pas sont-ils meilleurs en général ? Il faudrait plusieurs entraînements de chaque sorte.
+- Le gain va-t-il durer ?
 - Pourquoi le réseau progresse-t-il autant avec des armées qu'il n'a jamais étudiées ?
 - Que gagne-t-il à répéter dans le simulateur avant d'attaquer ?
 - Comment joue-t-il deux armées gardées pour un dernier test ?

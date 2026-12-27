@@ -182,7 +182,7 @@ Le programme affiche toujours les cinq ensemble. Fais pareil quand tu publies : 
 
 ## Les ouvertures de notre propre examen
 
-Dix jusqu'ici pour des réseaux, toutes dans cette liste. Les trois en gras sont sur la page d'accueil. Aucune note de l'examen n'a choisi un joueur, un réglage ou un arrêt. La faible note de nos scripts en ligue Légende (17 %) a toutefois fait partie de nos raisons de les améliorer, sur d'autres villages, et en les jugeant ailleurs que sur l'examen.
+Dix jusqu'ici pour des réseaux, toutes dans cette liste. Les trois en gras sont sur la page d'accueil. Les règles qui choisissent un joueur, un réglage ou un arrêt lisent d'autres tests, sur d'autres villages. Ces notes étaient connues quand nous avons changé ce qui suivrait une égalité entre deux entraînements, mais il n'y a pas eu d'égalité : voir plus bas. Un tiers des villages mis de côté pour cet examen est gardé pour une dernière confirmation, et aucune note n'y a été prise. La faible note de nos scripts en ligue Légende (17 %) a toutefois fait partie de nos raisons de les améliorer, sur d'autres villages, et en les jugeant ailleurs que sur l'examen.
 
 | Décembre 2026 | Qui a joué | Les cinq niveaux ensemble |
 |---|---|---:|
@@ -197,9 +197,12 @@ Dix jusqu'ici pour des réseaux, toutes dans cette liste. Les trois en gras sont
 | 27 | **en reinforcement learning, après 300 996 attaques** | 54 % (52–57) |
 | 27 | **un second entraînement à plus petits pas, après 301 012 attaques** | 56 % (54–58) |
 
-- **Le reinforcement learning n'a pas encore prouvé de progrès.** Après 150 504 attaques, l'entraînement principal était 2,4 points au-dessus de la copie finie (0,3 à 4,6). L'étape suivante ne l'a pas confirmé : aucun écart visible. Sur plusieurs ouvertures, un écart de cette taille peut venir de la chance seule.
+- **Le premier entraînement, à plus grands pas, n'a pas montré de progrès.** Après 150 504 attaques, il était 2,4 points au-dessus de la copie finie (0,3 à 4,6). L'étape suivante ne l'a pas confirmé : aucun écart visible. Sur plusieurs ouvertures, un écart de cette taille peut venir de la chance seule. Cet entraînement s'est arrêté depuis de lui-même, après 375 732 attaques, par une règle fixée avant son départ.
 - **Le second entraînement est 2,8 points au-dessus de la copie finie** (0,8 à 4,9). Il est parti du réseau des 150 504 attaques, et ne montre aucun progrès visible depuis (0,4 point, −1,6 à 2,3).
-- Un autre test, sur d'autres villages, décide lequel des deux continue. Le 27 décembre, nous avons changé ce qui se passe s'il finit à égalité : la meilleure moyenne continue. Les deux notes ci-dessus étaient alors connues, et la règle ne s'en sert pas.
+- **Le second entraînement a aussi gagné un test direct**, le 27 décembre au soir, vers 353 000 attaques chacun. Sur huit nouveaux tirages de 2 476 attaques, dans d'autres villages, il fait trois étoiles dans 83,9 % d'entre elles, contre 77,4 % pour le premier entraînement et 80,2 % pour la copie finie. Il devance le premier entraînement dans chacun des huit tirages, de 6,5 points en tout (± 1,3), et la copie de 3,7 (± 1,2). L'entraînement continue à partir de lui.
+- **Ce que ce test ne dit pas.** Il départage deux réseaux, pas deux réglages : chacun n'a été entraîné qu'une fois, et le premier était dans un creux. Il n'a ni village au-dessus du niveau de l'armée, ni attaque de ligue Légende : ses notes ne se comparent pas à celles du tableau.
+- **La règle de ce test était écrite avant le départ du second entraînement.** Le 27 décembre, quand les notes du tableau étaient déjà connues, nous avons changé deux fois ce qui suivrait une égalité, chaque fois en faveur du second entraînement. Le second changement est venu pendant que le test se jouait, avant toute lecture. Comme il n'y a pas eu d'égalité, ces changements n'ont joué aucun rôle.
+- Un troisième entraînement est en cours. Nous n'en donnons aucun résultat ici.
 - Les deux réseaux plus anciens avaient déjà appris la moitié de ces villages. Les autres n'en avaient appris aucun.
 - Nos scripts et une attaque très simple l'ont joué aussi, plusieurs fois, en partie pour vérifier que la même attaque donne le même combat.
 - **Les scripts améliorés l'ont joué une fois**, le 27 décembre : 59 % (57–62) en tout, et 20 % (15–24) en ligue Légende, où aucun écart avec les anciens ne se voit (2,5 points, −0,4 à 5,4). La page d'accueil garde les anciens, ceux qui ont joué les exemples de notre réseau.

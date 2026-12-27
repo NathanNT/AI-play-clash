@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="164" viewBox="0 0 760 164" role="img" aria-label="Niveau Standard : une attaque ordinaire ; 76 % trois étoiles ; 95 % deux étoiles ou plus ; 2,70 étoiles en moyenne, sur 3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="380" y="20" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Niveau Standard : une attaque ordinaire</text>
+<text x="127" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#257de0">76 %</text>
+<text x="127" y="144" text-anchor="middle" font-size="18" fill="#59636e">trois étoiles</text>
+<text x="380" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#1f2328">95 %</text>
+<text x="380" y="144" text-anchor="middle" font-size="18" fill="#59636e">deux étoiles ou plus</text>
+<line x1="253" y1="58" x2="253" y2="146" stroke="#d1d9e0"/>
+<text x="633" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#1f2328">2,70</text>
+<text x="633" y="144" text-anchor="middle" font-size="18" fill="#59636e">étoiles en moyenne, sur 3</text>
+<line x1="507" y1="58" x2="507" y2="146" stroke="#d1d9e0"/>
+</svg>

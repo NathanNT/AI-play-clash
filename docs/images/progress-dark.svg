@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="198" viewBox="0 0 760 198" role="img" aria-label="One simple attack for every army : 16 % ; Our best older network : 37 % ; This network, after copying : 53 % ; Then its own battles, small steps : 56 % ; The scripts it learned from : 59 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="306" y="25" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">One simple attack for every army</text>
+<path d="M318 8h93.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-93.6z" fill="#59626d"/>
+<text x="425.6" y="26" font-size="18" font-weight="600" fill="#f0f6fc">16 %</text>
+<text x="306" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Our best older network</text>
+<path d="M318 46h219.3a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-219.3z" fill="#59626d"/>
+<text x="551.3" y="64" font-size="18" font-weight="600" fill="#f0f6fc">37 %</text>
+<text x="306" y="101" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">This network, after copying</text>
+<path d="M318 84h320.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-320.5z" fill="#338ced"/>
+<text x="652.5" y="102" font-size="18" font-weight="600" fill="#f0f6fc">53 %</text>
+<text x="306" y="139" text-anchor="end" font-size="16" font-weight="600" fill="#f0f6fc">Then its own battles, small steps</text>
+<path d="M318 122h337.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-337.6z" fill="#338ced"/>
+<text x="669.6" y="140" font-size="18" font-weight="700" fill="#f0f6fc">56 %</text>
+<text x="306" y="177" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">The scripts it learned from</text>
+<path d="M318 160h353.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-353.5z" fill="#e76624"/>
+<text x="685.5" y="178" font-size="18" font-weight="600" fill="#f0f6fc">59 %</text>
+<line x1="318" y1="2" x2="318" y2="196" stroke="#3d444d"/>
+</svg>
