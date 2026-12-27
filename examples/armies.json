@@ -1,0 +1,26 @@
+{
+ "about": "Two armies, to see the form of the file. They were written for this example and prove nothing about what is strong. An examination needs at least two armies at each Town Hall it covers.",
+ "armies": [
+  {
+   "name": "balloons and hounds", "town_hall": 10,
+   "units": {"Lava Hound": 4, "Balloon": 22, "Minion": 5},
+   "spells": {"Haste": 4, "Rage": 2, "Freeze": 3},
+   "heroes": [
+    {"name": "Barbarian King", "gear": ["Giant Gauntlet", "Rage Vial"], "pet": null},
+    {"name": "Archer Queen", "gear": ["Archer Puppet", "Giant Arrow"], "pet": null}
+   ],
+   "castle": {"units": {"Lava Hound": 1, "Balloon": 1}, "spells": {"Haste": 1}, "siege": null}
+  },
+  {
+   "name": "yetis and bowlers", "town_hall": 12,
+   "units": {"Yeti": 10, "Bowler": 5, "Healer": 2, "Wizard": 8, "Wall Breaker": 4, "Archer": 2},
+   "spells": {"Rage": 3, "Jump": 2, "Freeze": 1},
+   "heroes": [
+    {"name": "Barbarian King", "gear": ["Giant Gauntlet", "Earthquake Boots"], "pet": null},
+    {"name": "Archer Queen", "gear": ["Healer Puppet", "Invisibility Vial"], "pet": null},
+    {"name": "Grand Warden", "gear": ["Eternal Tome", "Rage Gem"], "pet": null, "mode": "ground"}
+   ],
+   "castle": {"units": {"Yeti": 2, "Archer": 4}, "spells": {"Rage": 1}, "siege": "Wall Wrecker"}
+  }
+ ]
+}

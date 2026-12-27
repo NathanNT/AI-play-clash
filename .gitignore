@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+# What you make with your own copy of the game, and your examinations: keep them to yourself.
+/*.json
+*.secret.json
+*.jsonl
+*.openings.txt
+/villages/
+/aside/
+/de-cote/
+/learned*.txt
+game_database/
+# What must never come here.
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.so
+*.dll
+*.exe
+*.apk

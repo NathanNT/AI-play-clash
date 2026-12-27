@@ -1,0 +1,52 @@
+{
+ "about": "What a sensible army looks like, for the freely composed ones: a main force, those who help it, what opens the way, what cleans behind, and spells in the order they are taken. Written for this program from general knowledge of the game. Names are the game's; a family is used only where your cards allow its main force.",
+ "families": [
+  {"name": "giants and archers", "halls": [4, 7], "main": ["Giant"], "help": ["Archer", "Barbarian", "Wizard"], "open": ["Wall Breaker"], "clean": ["Goblin"], "spells": ["Healing", "Rage", "Lightning"]},
+  {"name": "balloons", "halls": [4, 9], "main": ["Balloon"], "help": ["Minion", "Archer"], "open": [], "clean": ["Minion", "Archer"], "spells": ["Rage", "Haste", "Lightning"]},
+  {"name": "dragons", "halls": [7, 13], "main": ["Dragon"], "help": ["Balloon"], "open": [], "clean": ["Baby Dragon", "Minion", "Archer"], "spells": ["Rage", "Lightning", "Earthquake", "Freeze"]},
+  {"name": "hogs", "halls": [7, 13], "main": ["Hog Rider"], "help": ["Healer", "Bowler", "Wizard"], "open": ["Wall Breaker"], "clean": ["Wizard", "Archer"], "spells": ["Healing", "Poison", "Freeze"]},
+  {"name": "witches and golems", "halls": [9, 14], "main": ["Witch"], "help": ["Golem", "Ice Golem", "Bowler"], "open": ["Wall Breaker"], "clean": ["Wizard"], "spells": ["Rage", "Jump", "Earthquake", "Freeze", "Poison"]},
+  {"name": "valkyries", "halls": [8, 13], "main": ["Valkyrie"], "help": ["Golem", "Healer"], "open": ["Wall Breaker"], "clean": ["Wizard", "Archer"], "spells": ["Rage", "Jump", "Earthquake", "Healing", "Poison"]},
+  {"name": "balloons and hounds", "halls": [9, 19], "main": ["Balloon"], "help": ["Lava Hound"], "open": [], "clean": ["Minion", "Baby Dragon"], "spells": ["Haste", "Rage", "Freeze", "Poison"]},
+  {"name": "bowlers and healers", "halls": [10, 15], "main": ["Bowler"], "help": ["Healer", "Ice Golem", "Witch"], "open": ["Wall Breaker"], "clean": ["Wizard"], "spells": ["Rage", "Jump", "Freeze", "Poison"]},
+  {"name": "hogs and miners", "halls": [10, 17], "main": ["Miner", "Hog Rider"], "help": ["Healer"], "open": ["Wall Breaker"], "clean": ["Wizard", "Baby Dragon"], "spells": ["Healing", "Rage", "Freeze", "Poison"]},
+  {"name": "electro dragons", "halls": [11, 17], "main": ["Electro Dragon"], "help": ["Balloon"], "open": [], "clean": ["Baby Dragon", "Minion"], "spells": ["Rage", "Freeze", "Lightning", "Earthquake"]},
+  {"name": "yetis", "halls": [12, 17], "main": ["Yeti"], "help": ["Bowler", "Ice Golem", "Healer"], "open": ["Wall Breaker"], "clean": ["Wizard", "Baby Dragon"], "spells": ["Rage", "Jump", "Freeze", "Invisibility", "Poison"]},
+  {"name": "super bowlers", "halls": [12, 19], "main": ["Super Bowler"], "help": ["Healer", "Ice Golem", "Apprentice Warden"], "open": ["Wall Breaker"], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Jump", "Freeze", "Overgrowth", "Invisibility"]},
+  {"name": "dragon riders", "halls": [13, 19], "main": ["Dragon Rider"], "help": ["Balloon", "Rocket Balloon"], "open": [], "clean": ["Baby Dragon", "Minion"], "spells": ["Rage", "Freeze", "Haste", "Invisibility"]},
+  {"name": "super witches", "halls": [12, 18], "main": ["Super Witch"], "help": ["Ice Golem", "Healer", "Bowler"], "open": ["Wall Breaker"], "clean": ["Wizard", "Baby Dragon"], "spells": ["Rage", "Jump", "Freeze", "Invisibility"]},
+  {"name": "electro titans", "halls": [14, 18], "main": ["Electro Titan"], "help": ["Healer", "Apprentice Warden", "Ice Golem"], "open": ["Wall Breaker"], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Freeze", "Jump", "Overgrowth"]},
+  {"name": "root riders", "halls": [15, 19], "main": ["Root Rider"], "help": ["Valkyrie", "Healer", "Apprentice Warden", "Druid"], "open": [], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Overgrowth", "Freeze", "Healing", "Revive"]},
+  {"name": "super yetis", "halls": [14, 19], "main": ["Super Yeti"], "help": ["Healer", "Apprentice Warden", "Ice Golem"], "open": ["Wall Breaker"], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Freeze", "Overgrowth", "Revive", "Jump"]},
+  {"name": "throwers", "halls": [16, 19], "main": ["Thrower"], "help": ["Healer", "Ice Golem", "Apprentice Warden", "Druid"], "open": ["Wall Breaker"], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Totem Spell", "Freeze", "Healing", "Revive"]},
+  {"name": "ruin witches", "halls": [16, 19], "main": ["Ruin Witch"], "help": ["Healer", "Ice Golem", "Super Yeti"], "open": ["Wall Breaker"], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Freeze", "Overgrowth", "Jump", "Revive"]},
+  {"name": "meteor golems", "halls": [18, 19], "main": ["Meteor Golem"], "help": ["Healer", "Thrower", "Apprentice Warden"], "open": [], "clean": ["Baby Dragon", "Wizard"], "spells": ["Rage", "Healing", "Freeze", "Overgrowth", "Revive"]}
+ ],
+ "gear": {
+  "Barbarian King": ["Giant Gauntlet", "Spiky Ball", "Earthquake Boots", "Rage Vial", "Vampstache", "Barbarian Puppet"],
+  "Archer Queen": ["Healer Puppet", "Invisibility Vial", "Frozen Arrow", "Magic Mirror", "Giant Arrow", "Archer Puppet"],
+  "Grand Warden": ["Eternal Tome", "Rage Gem", "Healing Tome", "Life Gem", "Fireball"],
+  "Royal Champion": ["Haste Vial", "Electro Boots", "Rocket Spear", "Royal Gem", "Seeking Shield"],
+  "Minion Prince": ["Dark Orb", "Henchmen Puppet", "Metal Pants", "Noble Iron", "Dark Crown"],
+  "Dragon Duke": ["Fire Heart", "Flame Blower", "Stun Blaster", "Rocket Backpack"]
+ },
+ "defending": [
+  {"halls": [4, 19], "units": {"Archer": 1}},
+  {"halls": [5, 12], "units": {"Wizard": 1}},
+  {"halls": [4, 10], "units": {"Balloon": 1}},
+  {"halls": [7, 11], "units": {"Dragon": 1}},
+  {"halls": [8, 13], "units": {"Valkyrie": 0.7, "Wizard": 0.3}},
+  {"halls": [9, 14], "units": {"Witch": 0.6, "Wizard": 0.4}},
+  {"halls": [9, 16], "units": {"Lava Hound": 1}},
+  {"halls": [10, 16], "units": {"Bowler": 0.6, "Wizard": 0.4}},
+  {"halls": [11, 19], "units": {"Ice Golem": 0.6, "Archer": 0.4}},
+  {"halls": [11, 19], "units": {"Electro Dragon": 0.7, "Balloon": 0.3}},
+  {"halls": [12, 19], "units": {"Super Minion": 1}},
+  {"halls": [12, 19], "units": {"Headhunter": 0.5, "Ice Golem": 0.5}},
+  {"halls": [14, 19], "units": {"Super Wizard": 0.6, "Ice Golem": 0.4}},
+  {"halls": [15, 19], "units": {"Root Rider": 0.6, "Archer": 0.4}}
+ ],
+ "healers": ["Healer"],
+ "useless_in_the_air": ["Jump"],
+ "never_defending": ["Wall Breaker", "Super Wall Breaker", "Healer", "Sneaky Goblin"]
+}
