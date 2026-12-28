@@ -182,30 +182,33 @@ At the end, it prints the five levels and their intervals.
 
 ## The openings of our own examination
 
-Ten so far for networks, all listed here. The three in bold are on the home page. The rules that choose a player, a setting or a stopping point read other tests, on other villages. These scores were known when we changed what would follow a tie between two trainings, but there was no tie: see below. A third of the villages set aside for this examination is kept for a last confirmation, and no score has been taken there. The low score of our scripts in the Legend League (17 %) was, however, one of our reasons to improve them, on other villages, with a judgement made elsewhere than on the examination.
+Eleven so far for networks, all listed here. The three in bold are on the home page. The rules that choose a player, a setting or a stopping point read other tests, on other villages. These scores were known when we changed what would follow a tie between two trainings, but there was no tie: see below. On 28 December, we also removed a rule written a few hours earlier, which would have ended the second training at 600,000 attacks without a proven gain. We proposed this before its score at 450,488 was known, from a review on other villages, and settled it after. A third of the villages set aside for this examination is kept for a last confirmation, and no score has been taken there. The low score of our scripts in the Legend League (17 %) was, however, one of our reasons to improve them, on other villages, with a judgement made elsewhere than on the examination.
 
 | December 2026 | Who played | All five levels |
 |---|---|---:|
-| 25 | our network, after a first pass over its examples | 48 % (46–51) |
-| 25 | an older network, on every army | 37 % (34–40) |
-| 25 | another older network, on every army | 36 % (33–39) |
-| 25 | a smaller network, which had learned eight armies only | 25 % (22–28) |
-| 26 | **our network, copying finished** | 53 % (51–56) |
-| 26 | in reinforcement learning, after 105,452 attacks | 53 % (51–56) |
-| 26 | the best one until then on another, smaller test, after 11,264 attacks | 54 % (51–56) |
-| 26 | in reinforcement learning, after 150,504 attacks | 56 % (53–58) |
-| 27 | **in reinforcement learning, after 300,996 attacks** | 54 % (52–57) |
-| 27 | **a second training with smaller steps, after 301,012 attacks** | 56 % (54–58) |
+| 25 | our network, after a first pass over its examples | 48.1 % (45.5–50.8) |
+| 25 | an older network, on every army | 36.6 % (33.5–40.0) |
+| 25 | another older network, on every army | 36.2 % (33.0–39.4) |
+| 25 | a smaller network, which had learned eight armies only | 25.0 % (22.4–27.9) |
+| 26 | **our network, copying finished** | 53.2 % (50.6–55.8) |
+| 26 | in reinforcement learning, after 105,452 attacks | 53.3 % (50.6–55.9) |
+| 26 | the best one until then on another, smaller test, after 11,264 attacks | 53.6 % (51.0–56.3) |
+| 26 | in reinforcement learning, after 150,504 attacks | 55.6 % (53.2–58.1) |
+| 27 | in reinforcement learning, after 300,996 attacks | 54.0 % (51.6–56.5) |
+| 27 | **a second training with smaller steps, after 301,012 attacks** | 56.0 % (53.7–58.3) |
+| 28 | **the same training, after 450,488 attacks** | 60.5 % (58.2–62.8) |
 
 - **The first training, with larger steps, has not shown a gain.** After 150,504 attacks, it stood 2.4 points above the finished copy (0.3 to 4.6). The next stage did not confirm it: no visible gap. Among several openings, one gap of this size can come from luck alone. This training has since stopped by itself, after 375,732 attacks, by a rule set before it started.
-- **The second training is 2.8 points above the finished copy** (0.8 to 4.9). It left from the network of 150,504 attacks, and shows no visible gain since (0.4 points, −1.6 to 2.3).
+- **The second training gains.** It left from the network of 150,504 attacks. After 301,012, it stood 2.8 points above the finished copy (0.8 to 4.9). After 450,488, it stands 7.3 points above it (5.1 to 9.5), and 4.5 above itself at 301,012 (2.5 to 6.5). Our reviews, on other villages, see less between these two stages: 1.4 points (± 1.4), which is not established.
+- **On this examination, it is ahead of our scripts for the first time, still within the margin of error**: 1.9 points over those it learned from (−0.3 to 4.0), and 1.1 over the improved ones (−1.0 to 3.2). In the Legend League, it is at 27 % (20–33), against 17 % and 20 %.
+- **On our regular test, the scripts are still ahead**: 86.6 % against 83.9 %, over 5,320 more ordinary attacks on other villages, with the 90 armies (2.7 points, 1.2 to 4.3). Most of the gap comes from Town Hall 19. The scripts were partly developed on these villages.
 - **The second training also won a direct test**, on the evening of 27 December, at about 353,000 attacks each. On eight new draws of 2,476 attacks, on other villages, it takes three stars in 83.9 % of them, against 77.4 % for the first training and 80.2 % for the finished copy. It leads the first one in all eight draws, by 6.5 points overall (± 1.3), and the copy by 3.7 (± 1.2). Training goes on from it.
 - **What this test does not say.** It separates two networks, not two settings: each was trained once, and the first one was at a low point. It has no village above the army's level and no Legend League attack, so its scores do not compare with the table.
 - **The rule of this test was written before the second training began.** On 27 December, when the scores of the table were already known, we changed twice what would follow a tie, each time in favour of the second training. The second change came while the test was under way, before any result was read. As there was no tie, these changes played no part.
-- A third training is under way. We give no result for it here.
+- A third training did less well in the same direct test, and we stopped it on 28 December: [the paper](../paper/) gives its result. A fourth is under way, and we give no result for it here.
 - The two older networks had already learned half of these villages. The others had learned none.
 - Our scripts and a very simple attack played it too, several times, also to check that the same attack gives the same battle.
-- **The improved scripts played it once**, on 27 December: 59 % (57–62) in all, and 20 % (15–24) in the Legend League, where no gap with the old ones shows (2.5 points, −0.4 to 5.4). The home page keeps the old ones, which played the examples of our network.
+- **The improved scripts played it once**, on 27 December: 59.4 % (57.1–61.9) in all, and 20 % (15–24) in the Legend League, where no gap with the old ones shows (2.5 points, −0.4 to 5.4). The home page keeps the old ones, which played the examples of our network.
 
 ## Compare two scores
 

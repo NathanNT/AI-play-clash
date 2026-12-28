@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="164" viewBox="0 0 760 164" role="img" aria-label="Standard level: an ordinary attack ; 76 % three stars ; 95 % two stars or more ; 2.70 stars on average, out of 3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="164" viewBox="0 0 760 164" role="img" aria-label="Standard level: an ordinary attack ; 80 % three stars ; 94 % two stars or more ; 2.73 stars on average, out of 3" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <text x="380" y="20" text-anchor="middle" font-size="18" font-weight="600" fill="#f0f6fc">Standard level: an ordinary attack</text>
-<text x="127" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#338ced">76 %</text>
+<text x="127" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#338ced">80 %</text>
 <text x="127" y="144" text-anchor="middle" font-size="18" fill="#9198a1">three stars</text>
-<text x="380" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#f0f6fc">95 %</text>
+<text x="380" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#f0f6fc">94 %</text>
 <text x="380" y="144" text-anchor="middle" font-size="18" fill="#9198a1">two stars or more</text>
 <line x1="253" y1="58" x2="253" y2="146" stroke="#3d444d"/>
-<text x="633" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#f0f6fc">2.70</text>
+<text x="633" y="106" text-anchor="middle" font-size="64" font-weight="700" fill="#f0f6fc">2.73</text>
 <text x="633" y="144" text-anchor="middle" font-size="18" fill="#9198a1">stars on average, out of 3</text>
 <line x1="507" y1="58" x2="507" y2="146" stroke="#3d444d"/>
 </svg>
