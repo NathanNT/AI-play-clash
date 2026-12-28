@@ -7,6 +7,8 @@
 
 <p align="center"><a href="README.fr.md">Français</a> · <a href="paper/">The paper</a> · <a href="docs/exam.md">Draw your own examination</a> · <a href="docs/player.md">Write a player</a> · <a href="DISCLAIMER.md">Disclaimer</a></p>
 
+<p align="center"><strong>The network learns to attack with <a href="https://github.com/NathanNT/clash-battle-engine">Clash Battle Engine</a></strong>: its battles are simulated offline by the game's own combat engine.</p>
+
 ## How well does it play?
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers-dark.svg"><img src="docs/images/numbers-light.svg" width="760" alt="Standard level, an ordinary attack: 80 % three stars, 94 % two stars or more, 2.73 stars on average out of 3"></picture></p>
