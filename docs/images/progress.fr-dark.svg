@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="236" viewBox="0 0 760 236" role="img" aria-label="Une attaque simple pour toutes les armées : 16,0 % ; Notre meilleur ancien réseau : 36,6 % ; Ce réseau, après la copie : 53,2 % ; Après 301 012 combats à lui : 56,0 % ; Après 450 488 combats à lui : 60,5 % ; Les scripts dont il a appris : 58,6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" role="img" aria-label="Une attaque simple pour toutes les armées : 16,0 % ; Notre meilleur ancien réseau : 36,6 % ; Ce réseau, après la copie : 53,2 % ; Après 450 488 combats à lui : 60,5 % ; Après 601 000 combats à lui : 60,2 % ; Après 750 496, avec une correction : 63,2 % ; Les scripts dont il a appris : 58,6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <text x="306" y="25" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Une attaque simple pour toutes les armées</text>
-<path d="M318 8h93.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-93.6z" fill="#59626d"/>
-<text x="425.6" y="26" font-size="18" font-weight="600" fill="#f0f6fc">16,0 %</text>
+<path d="M318 8h87.1a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-87.1z" fill="#59626d"/>
+<text x="419.1" y="26" font-size="18" font-weight="600" fill="#f0f6fc">16,0 %</text>
 <text x="306" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Notre meilleur ancien réseau</text>
-<path d="M318 46h219.3a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-219.3z" fill="#59626d"/>
-<text x="551.3" y="64" font-size="18" font-weight="600" fill="#f0f6fc">36,6 %</text>
+<path d="M318 46h204.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-204.5z" fill="#59626d"/>
+<text x="536.5" y="64" font-size="18" font-weight="600" fill="#f0f6fc">36,6 %</text>
 <text x="306" y="101" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Ce réseau, après la copie</text>
-<path d="M318 84h320.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-320.5z" fill="#338ced"/>
-<text x="652.5" y="102" font-size="18" font-weight="600" fill="#f0f6fc">53,2 %</text>
-<text x="306" y="139" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Après 301 012 combats à lui</text>
-<path d="M318 122h337.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-337.6z" fill="#338ced"/>
-<text x="669.6" y="140" font-size="18" font-weight="600" fill="#f0f6fc">56,0 %</text>
-<text x="306" y="177" text-anchor="end" font-size="16" font-weight="600" fill="#f0f6fc">Après 450 488 combats à lui</text>
-<path d="M318 160h365.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-365.0z" fill="#338ced"/>
-<text x="697.0" y="178" font-size="18" font-weight="700" fill="#f0f6fc">60,5 %</text>
-<text x="306" y="215" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Les scripts dont il a appris</text>
-<path d="M318 198h353.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-353.5z" fill="#e76624"/>
-<text x="685.5" y="216" font-size="18" font-weight="600" fill="#f0f6fc">58,6 %</text>
-<line x1="318" y1="2" x2="318" y2="234" stroke="#3d444d"/>
+<path d="M318 84h299.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-299.0z" fill="#338ced"/>
+<text x="631.0" y="102" font-size="18" font-weight="600" fill="#f0f6fc">53,2 %</text>
+<text x="306" y="139" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Après 450 488 combats à lui</text>
+<path d="M318 122h340.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-340.6z" fill="#338ced"/>
+<text x="672.6" y="140" font-size="18" font-weight="600" fill="#f0f6fc">60,5 %</text>
+<text x="306" y="177" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Après 601 000 combats à lui</text>
+<path d="M318 160h338.9a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-338.9z" fill="#338ced"/>
+<text x="670.9" y="178" font-size="18" font-weight="600" fill="#f0f6fc">60,2 %</text>
+<text x="306" y="215" text-anchor="end" font-size="16" font-weight="600" fill="#f0f6fc">Après 750 496, avec une correction</text>
+<path d="M318 198h356.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-356.0z" fill="#338ced"/>
+<text x="688.0" y="216" font-size="18" font-weight="700" fill="#f0f6fc">63,2 %</text>
+<text x="306" y="253" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Les scripts dont il a appris</text>
+<path d="M318 236h329.8a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-329.8z" fill="#e76624"/>
+<text x="661.8" y="254" font-size="18" font-weight="600" fill="#f0f6fc">58,6 %</text>
+<line x1="318" y1="2" x2="318" y2="272" stroke="#3d444d"/>
 </svg>

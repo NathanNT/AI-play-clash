@@ -11,43 +11,45 @@
 
 ## How well does it play?
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers-dark.svg"><img src="docs/images/numbers-light.svg" width="760" alt="Standard level, an ordinary attack: 80 % three stars, 94 % two stars or more, 2.73 stars on average out of 3"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers-dark.svg"><img src="docs/images/numbers-light.svg" width="760" alt="Standard level, an ordinary attack: 80 % three stars, 93 % two stars or more, 2.73 stars on average out of 3"></picture></p>
 
-<p align="center"><strong>Over the whole examination, hard levels included, it beats our scripts: 60.5 % of three stars, against 59.4 % and 58.6 %.</strong><br>58.6 % is for the scripts it learned from, 59.4 % for the same ones, improved since.</p>
+<p align="center"><strong>Over the whole examination, hard levels included, it beats our scripts: 63.2 % of three stars, against 59.4 % and 58.6 %.</strong><br>58.6 % is for the scripts it learned from, 59.4 % for the same ones, improved since. Both leads are now beyond the margin of error.</p>
 
-<p align="center">At the Standard level, an army as players use it attacks a village of the same Town Hall that the network never learned from.<br>One attempt, no rehearsal, traps hidden. On average, 97.3 % of the village is destroyed.</p>
+<p align="center">At the Standard level, an army as players use it attacks a village of the same Town Hall that the network never learned from.<br>One attempt, no rehearsal, traps hidden. On average, 97.2 % of the village is destroyed.</p>
 
-<p align="center"><sub>512 simulated attacks. Standard is one of the five levels of the examination below, and the easiest. 95 % intervals: 76 to 84 % for three stars, 91 to 96 % for two stars or more.</sub></p>
+<p align="center"><sub>512 simulated attacks. Standard is one of the five levels of the examination below, and the easiest. 95 % intervals: 76 to 83 % for three stars, 90 to 96 % for two stars or more.</sub></p>
 
-**A single network does all of this.** It has 4 million parameters, and plays the 90 armies it learned, from Town Hall 4 to 19. With new armies, composed by a program, it still gets 65 % of three stars.
+**A single network does all of this.** It has 4 million parameters, and plays the 90 armies it learned, from Town Hall 4 to 19. With new armies, composed by a program, it still gets 71 % of three stars.
 
 > [!NOTE]
-> **Training in progress.** These are the results of 28 December 2026. They will change.
+> **Training in progress.** These are its best results so far, read on 29 December 2026. They will change. The next step, rehearsing each attack in the simulator before playing it, is in progress and not counted here.
 
 ## The whole examination
 
-<h3 align="center">Five levels, from ordinary to very hard: 60.5 % of three-star attacks. The scripts: 58.6 %</h3>
+<h3 align="center">Five levels, from ordinary to very hard. Its best score: 63.2 % of three-star attacks. The scripts: 58.6 %</h3>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/progress-dark.svg"><img src="docs/images/progress-light.svg" width="760" alt="Three-star attacks over the whole examination. One simple attack for every army: 16.0 %. Our best older network: 36.6 %. This network, after copying: 53.2 %. After 301,012 battles of its own: 56.0 %. After 450,488: 60.5 %. The scripts it learned from: 58.6 %"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/progress-dark.svg"><img src="docs/images/progress-light.svg" width="760" alt="Three-star attacks over the whole examination. One simple attack for every army: 16.0 %. Our best older network: 36.6 %. This network, after copying: 53.2 %. After 450,488 battles of its own: 60.5 %. After 601,000: 60.2 %. After 750,496, with a correction: 63.2 %. The scripts it learned from: 58.6 %"></picture></p>
 
 <p align="center"><sub>Share of three-star attacks. The same 2,048 attacks for everybody, one attempt each.</sub></p>
 
-**In 150,000 more battles of its own, it has gained 4.5 points** on this examination (2.5 to 6.5): from 56.0 to 60.5 %.
+**Since copying, it has gained 10.1 points** on this examination (7.9 to 12.3).
+
+**The last 3.1 points (1.1 to 5.1) mix two things:** 150,000 more battles, and a correction of its sight, on 29 December. Until then, a fallen hero vanished from what it sees, and it often cast its Revive spell far from the place. A small fixed part, fitted on Revive spells cast by our scripts, now shows it where its heroes fell. The gain is clear only on the 617 attacks with this spell: 5.5 points (1.5 to 9.6), against 2.0 (−0.3 to 4.3) on the others.
 
 The Standard level is an ordinary attack. The others change the army, compose a new one, go one Town Hall above, or play by the rules of the Legend League. The five are always shown together:
 
-| Level | The attack | After copying | After 301,012 battles of its own | After 450,488 | The scripts |
-|---|---|---:|---:|---:|---:|
-| **Standard** | an army as players use it, a village of the same Town Hall | 72 %<br>(68–76) | 76 %<br>(72–80) | 80 %<br>(76–84) | 80 %<br>(77–84) |
-| **Varied** | a changed army, another castle, or a village one Town Hall below | 70 %<br>(66–73) | 70 %<br>(67–74) | 73 %<br>(69–76) | 74 %<br>(70–77) |
-| **Unfamiliar** | an army composed by a program | 56 %<br>(50–62) | 60 %<br>(54–65) | 65 %<br>(60–71) | 63 %<br>(58–69) |
-| **Hard** | a village one Town Hall above | 13 %<br>(10–17) | 19 %<br>(15–23) | 26 %<br>(21–30) | 20 %<br>(15–24) |
-| **Legend** | the rules of the Legend League | 18 %<br>(14–23) | 20 %<br>(15–25) | 27 %<br>(20–33) | 17 %<br>(13–21) |
-| **All** | 2,048 attacks | **53.2 %**<br>(50.6⁠–⁠55.8) | **56.0 %**<br>(53.7⁠–⁠58.3) | **60.5 %**<br>(58.2⁠–⁠62.8) | **58.6 %**<br>(56.4⁠–⁠61.1) |
+| Level | The attack | After copying | After 450,488 battles of its own | After 601,000 | After 750,496 | The scripts |
+|---|---|---:|---:|---:|---:|---:|
+| **Standard** | an army as players use it, a village of the same Town Hall | 72 %<br>(68–76) | 80 %<br>(76–84) | 80 %<br>(77–84) | 80 %<br>(76–83) | 80 %<br>(77–84) |
+| **Varied** | a changed army, another castle, or a village one Town Hall below | 70 %<br>(66–73) | 73 %<br>(69–76) | 72 %<br>(68–75) | 79 %<br>(76–82) | 74 %<br>(70–77) |
+| **Unfamiliar** | an army composed by a program | 56 %<br>(50–62) | 65 %<br>(60–71) | 69 %<br>(64–75) | 71 %<br>(65–76) | 63 %<br>(58–69) |
+| **Hard** | a village one Town Hall above | 13 %<br>(10–17) | 26 %<br>(21–30) | 19 %<br>(15–24) | 24 %<br>(19–28) | 20 %<br>(15–24) |
+| **Legend** | the rules of the Legend League | 18 %<br>(14–23) | 27 %<br>(20–33) | 28 %<br>(23–34) | 28 %<br>(23–34) | 17 %<br>(13–21) |
+| **All** | 2,048 attacks | **53.2 %**<br>(50.6⁠–⁠55.8) | **60.5 %**<br>(58.2⁠–⁠62.8) | **60.2 %**<br>(57.8⁠–⁠62.5) | **63.2 %**<br>(60.9⁠–⁠65.6) | **58.6 %**<br>(56.4⁠–⁠61.1) |
 
-<sub>Share of three-star attacks, 95 % interval in brackets. The network is the same, read three times. An earlier training, with larger steps, was at 54.0 % after 300,996 battles, and has since stopped: <a href="docs/exam.md#the-openings-of-our-own-examination">every score we took is listed</a>. Nobody, scripts included, tries an attack in the simulator before playing it.</sub>
+<sub>Share of three-star attacks, 95 % interval in brackets. The network is the same, shown at four moments, the last one with the correction. An earlier training, with larger steps, was at 54.0 % after 300,996 battles, and has since stopped: <a href="docs/exam.md#the-openings-of-our-own-examination">every score we took is listed</a>. Nobody, scripts included, tries an attack in the simulator before playing it.</sub>
 
-**Its lead comes from the hardest attacks:** 26 % against 20 % one Town Hall above, and 27 % against 17 % in the Legend League. On ordinary ones, the examination does not separate them, and our regular test puts the scripts ahead.
+**Its clearest lead is in the Legend League,** 28 % against 17 %. It is also ahead at the Varied level, 79 % against 74 %, less certainly. At the other three, the examination does not clearly separate them.
 
 ## The recipe
 
@@ -55,7 +57,7 @@ This is what our trials suggest. Each was run once, so it is a working hypothesi
 
 1. **Good and varied examples first.** Copying attacks checked in the simulator, with 90 armies, was enough to reach 53 %. Our older networks, taught by a weaker player, stopped at 37 % after more than a million battles of their own. The network itself also changed in between.
 2. **Small steps, and many battles.** One attack owes much to luck. Small steps average over more battles before the network moves far, and that removes much of the noise. In a direct test on other villages, they won: 83.9 % of three stars, against 77.4 % with larger steps and 80.2 % for copying alone.
-3. **Time and many attempts.** They only pay once the first two are in place. With small steps, some 150,000 more battles took the network from 56.0 to 60.5 %.
+3. **Time and many attempts.** They only pay once the first two are in place. With small steps, some 150,000 more battles took the network from 56.0 to 60.5 %. The next 150,000 changed nothing we can measure.
 4. **Careful measurement.** A single score misleads: our first training, with larger steps, looked 2.4 points ahead of copying alone at one stage, and only 0.8 at the next.
 
 ## How it learns
@@ -72,9 +74,9 @@ There are no games by people to learn from here. So AI agents write attack scrip
 ## What to keep in mind
 
 - **Everything is simulated.** No battle here has been compared with a real one in the game.
-- **It beats our scripts on this examination, which does not make it the better player everywhere.** The lead is 1.9 points over those it learned from (−0.3 to 4.0), and 1.1 over the improved ones (−1.0 to 3.2): other attacks could reverse it.
-- **On our regular test, the scripts are still ahead**: 86.6 % against 83.9 %, over 5,320 more ordinary attacks on other villages, with the 90 armies (2.7 points, 1.2 to 4.3). Most of the gap comes from Town Hall 19. The scripts were partly developed on these villages.
-- **How fast it still gains is less clear.** Over the same 150,000 battles, our reviews on other villages see 1.4 points (± 1.4), not 4.5.
+- **It beats our scripts on this examination, which does not make it the better player everywhere.** The lead is 4.6 points over those it learned from (2.5 to 6.7), and 3.9 over the improved ones (1.8 to 6.0).
+- **On our last regular test, the scripts were ahead, within the margin of error**: 86.6 % against 85.1 %, over 5,320 more ordinary attacks on other villages, with the 90 armies (1.5 points, −0.1 to 3.0). That was after 602,024 battles, before the correction. The scripts were partly developed on these villages.
+- **We do not know whether it still learns from its own battles.** Since 301,012 of them, none of our reviews on other villages has established a gain.
 - **The direct test separates two networks, not two settings.** Smaller steps lead by 6.5 points (± 1.3), but each was trained once, and the other training was at a low point. The test has no village above the army's level and no Legend League attack: its scores do not compare with those of the examination.
 - **Nobody outside can check these scores**, because our examination stays closed. [The paper](paper/) gives the other limits.
 

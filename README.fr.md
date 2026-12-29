@@ -11,43 +11,45 @@
 
 ## Est-ce qu'il joue bien ?
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers.fr-dark.svg"><img src="docs/images/numbers.fr-light.svg" width="760" alt="Niveau Standard, une attaque ordinaire : 80 % de trois étoiles, 94 % de deux étoiles ou plus, 2,73 étoiles en moyenne sur 3"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers.fr-dark.svg"><img src="docs/images/numbers.fr-light.svg" width="760" alt="Niveau Standard, une attaque ordinaire : 80 % de trois étoiles, 93 % de deux étoiles ou plus, 2,73 étoiles en moyenne sur 3"></picture></p>
 
-<p align="center"><strong>Sur l'examen entier, niveaux difficiles compris, il bat nos scripts : 60,5 % de trois étoiles, contre 59,4 % et 58,6 %.</strong><br>58,6 % pour les scripts dont il a appris, 59,4 % pour les mêmes, améliorés depuis.</p>
+<p align="center"><strong>Sur l'examen entier, niveaux difficiles compris, il bat nos scripts : 63,2 % de trois étoiles, contre 59,4 % et 58,6 %.</strong><br>58,6 % pour les scripts dont il a appris, 59,4 % pour les mêmes, améliorés depuis. Ces deux avances dépassent maintenant la marge d'erreur.</p>
 
-<p align="center">Au niveau Standard, une armée telle que les joueurs l'utilisent attaque un village du même HDV que le réseau n'a jamais appris.<br>Un seul essai, sans répétition, pièges cachés. En moyenne, 97,3 % du village est détruit.</p>
+<p align="center">Au niveau Standard, une armée telle que les joueurs l'utilisent attaque un village du même HDV que le réseau n'a jamais appris.<br>Un seul essai, sans répétition, pièges cachés. En moyenne, 97,2 % du village est détruit.</p>
 
-<p align="center"><sub>512 attaques simulées. Standard est l'un des cinq niveaux de l'examen plus bas, et le plus facile. Intervalles à 95 % : 76 à 84 % pour trois étoiles, 91 à 96 % pour deux étoiles ou plus.</sub></p>
+<p align="center"><sub>512 attaques simulées. Standard est l'un des cinq niveaux de l'examen plus bas, et le plus facile. Intervalles à 95 % : 76 à 83 % pour trois étoiles, 90 à 96 % pour deux étoiles ou plus.</sub></p>
 
-**Un seul réseau fait tout cela.** Il a 4 millions de paramètres, et joue les 90 armées qu'il a apprises, de l'HDV 4 à l'HDV 19. Avec des armées nouvelles, composées par un programme, il fait encore 65 % de trois étoiles.
+**Un seul réseau fait tout cela.** Il a 4 millions de paramètres, et joue les 90 armées qu'il a apprises, de l'HDV 4 à l'HDV 19. Avec des armées nouvelles, composées par un programme, il fait encore 71 % de trois étoiles.
 
 > [!NOTE]
-> **Entraînement en cours.** Ce sont les résultats du 28 décembre 2026. Ils vont changer.
+> **Entraînement en cours.** Ce sont ses meilleurs résultats jusqu'ici, lus le 29 décembre 2026. Ils vont changer. L'étape suivante, répéter chaque attaque dans le simulateur avant de la jouer, est en cours et n'est pas comptée ici.
 
 ## L'examen entier
 
-<h3 align="center">Cinq niveaux, de l'ordinaire au très difficile : 60,5 % d'attaques à trois étoiles. Les scripts : 58,6 %</h3>
+<h3 align="center">Cinq niveaux, de l'ordinaire au très difficile. Sa meilleure note : 63,2 % d'attaques à trois étoiles. Les scripts : 58,6 %</h3>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/progress.fr-dark.svg"><img src="docs/images/progress.fr-light.svg" width="760" alt="Attaques à trois étoiles sur l'examen entier. Une attaque simple pour toutes les armées : 16,0 %. Notre meilleur ancien réseau : 36,6 %. Ce réseau, après la copie : 53,2 %. Après 301 012 combats à lui : 56,0 %. Après 450 488 : 60,5 %. Les scripts dont il a appris : 58,6 %"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/progress.fr-dark.svg"><img src="docs/images/progress.fr-light.svg" width="760" alt="Attaques à trois étoiles sur l'examen entier. Une attaque simple pour toutes les armées : 16,0 %. Notre meilleur ancien réseau : 36,6 %. Ce réseau, après la copie : 53,2 %. Après 450 488 combats à lui : 60,5 %. Après 601 000 : 60,2 %. Après 750 496, avec une correction : 63,2 %. Les scripts dont il a appris : 58,6 %"></picture></p>
 
 <p align="center"><sub>Part des attaques à trois étoiles. Les mêmes 2 048 attaques pour tous, un essai chacune.</sub></p>
 
-**En 150 000 combats de plus, il a gagné 4,5 points** à cet examen (2,5 à 6,5) : de 56,0 à 60,5 %.
+**Depuis la copie, il a gagné 10,1 points** à cet examen (7,9 à 12,3).
+
+**Les 3,1 derniers points (1,1 à 5,1) mélangent deux choses :** 150 000 combats de plus, et une correction de sa vue, le 29 décembre. Jusque-là, un héros tombé disparaissait de ce qu'il voit, et il lançait souvent son sort de Réanimation loin de l'endroit. Une petite pièce fixe, ajustée sur des Réanimations lancées par nos scripts, lui montre maintenant où ses héros sont tombés. Le gain n'est net que sur les 617 attaques avec ce sort : 5,5 points (1,5 à 9,6), contre 2,0 (−0,3 à 4,3) sur les autres.
 
 Le niveau Standard est une attaque ordinaire. Les autres changent l'armée, en composent une nouvelle, montent d'un HDV, ou suivent les règles de la ligue Légende. Les cinq sont toujours montrés ensemble :
 
-| Niveau | L'attaque | Après la copie | Après 301 012 combats à lui | Après 450 488 | Les scripts |
-|---|---|---:|---:|---:|---:|
-| **Standard** | une armée telle que les joueurs l'utilisent, un village du même HDV | 72 %<br>(68–76) | 76 %<br>(72–80) | 80 %<br>(76–84) | 80 %<br>(77–84) |
-| **Varié** | une armée modifiée, un autre château, ou un village un HDV en dessous | 70 %<br>(66–73) | 70 %<br>(67–74) | 73 %<br>(69–76) | 74 %<br>(70–77) |
-| **Inconnu** | une armée composée par un programme | 56 %<br>(50–62) | 60 %<br>(54–65) | 65 %<br>(60–71) | 63 %<br>(58–69) |
-| **Difficile** | un village un HDV au-dessus | 13 %<br>(10–17) | 19 %<br>(15–23) | 26 %<br>(21–30) | 20 %<br>(15–24) |
-| **Légende** | les règles de la ligue Légende | 18 %<br>(14–23) | 20 %<br>(15–25) | 27 %<br>(20–33) | 17 %<br>(13–21) |
-| **Tout** | 2 048 attaques | **53,2 %**<br>(50,6⁠–⁠55,8) | **56,0 %**<br>(53,7⁠–⁠58,3) | **60,5 %**<br>(58,2⁠–⁠62,8) | **58,6 %**<br>(56,4⁠–⁠61,1) |
+| Niveau | L'attaque | Après la copie | Après 450 488 combats à lui | Après 601 000 | Après 750 496 | Les scripts |
+|---|---|---:|---:|---:|---:|---:|
+| **Standard** | une armée telle que les joueurs l'utilisent, un village du même HDV | 72 %<br>(68–76) | 80 %<br>(76–84) | 80 %<br>(77–84) | 80 %<br>(76–83) | 80 %<br>(77–84) |
+| **Varié** | une armée modifiée, un autre château, ou un village un HDV en dessous | 70 %<br>(66–73) | 73 %<br>(69–76) | 72 %<br>(68–75) | 79 %<br>(76–82) | 74 %<br>(70–77) |
+| **Inconnu** | une armée composée par un programme | 56 %<br>(50–62) | 65 %<br>(60–71) | 69 %<br>(64–75) | 71 %<br>(65–76) | 63 %<br>(58–69) |
+| **Difficile** | un village un HDV au-dessus | 13 %<br>(10–17) | 26 %<br>(21–30) | 19 %<br>(15–24) | 24 %<br>(19–28) | 20 %<br>(15–24) |
+| **Légende** | les règles de la ligue Légende | 18 %<br>(14–23) | 27 %<br>(20–33) | 28 %<br>(23–34) | 28 %<br>(23–34) | 17 %<br>(13–21) |
+| **Tout** | 2 048 attaques | **53,2 %**<br>(50,6⁠–⁠55,8) | **60,5 %**<br>(58,2⁠–⁠62,8) | **60,2 %**<br>(57,8⁠–⁠62,5) | **63,2 %**<br>(60,9⁠–⁠65,6) | **58,6 %**<br>(56,4⁠–⁠61,1) |
 
-<sub>Part des attaques à trois étoiles, intervalle à 95 % entre parenthèses. C'est le même réseau, lu trois fois. Un entraînement plus ancien, à plus grands pas, était à 54,0 % après 300 996 combats, et s'est arrêté depuis : <a href="docs/exam.fr.md#les-ouvertures-de-notre-propre-examen">toutes les notes prises sont dans cette liste</a>. Personne, scripts compris, n'essaie une attaque dans le simulateur avant de la jouer.</sub>
+<sub>Part des attaques à trois étoiles, intervalle à 95 % entre parenthèses. C'est le même réseau, montré à quatre moments, le dernier avec la correction. Un entraînement plus ancien, à plus grands pas, était à 54,0 % après 300 996 combats, et s'est arrêté depuis : <a href="docs/exam.fr.md#les-ouvertures-de-notre-propre-examen">toutes les notes prises sont dans cette liste</a>. Personne, scripts compris, n'essaie une attaque dans le simulateur avant de la jouer.</sub>
 
-**Son avance vient des attaques les plus difficiles :** 26 % contre 20 % un HDV au-dessus, et 27 % contre 17 % en ligue Légende. Sur les attaques ordinaires, l'examen ne les départage pas, et notre test habituel met les scripts devant.
+**Son avance la plus nette est en ligue Légende,** 28 % contre 17 %. Il est aussi devant au niveau Varié, 79 % contre 74 %, mais c'est moins sûr. Aux trois autres, l'examen ne les départage pas nettement.
 
 ## La recette
 
@@ -55,7 +57,7 @@ C'est ce que suggèrent nos essais. Chacun n'a été fait qu'une fois, c'est don
 
 1. **D'abord des exemples bons et variés.** Copier des attaques vérifiées dans le simulateur, avec 90 armées, a suffi pour atteindre 53 %. Nos anciens réseaux, formés par un joueur plus faible, se sont arrêtés à 37 % après plus d'un million de combats à eux. Le réseau lui-même a aussi changé entre-temps.
 2. **De petits pas, et beaucoup de combats.** Une attaque seule doit beaucoup à la chance. À petits pas, le réseau fait la moyenne sur plus de combats avant de bouger beaucoup, ce qui enlève une bonne part du bruit. Dans un test direct, sur d'autres villages, ils ont gagné : 83,9 % de trois étoiles, contre 77,4 % à plus grands pas et 80,2 % pour la copie seule.
-3. **Du temps et beaucoup d'essais.** Ils ne servent qu'une fois les deux premières choses en place. À petits pas, environ 150 000 combats de plus ont mené le réseau de 56,0 à 60,5 %.
+3. **Du temps et beaucoup d'essais.** Ils ne servent qu'une fois les deux premières choses en place. À petits pas, environ 150 000 combats de plus ont mené le réseau de 56,0 à 60,5 %. Les 150 000 suivants n'ont rien changé de mesurable.
 4. **Bien mesurer.** Une note seule trompe : notre premier entraînement, à plus grands pas, semblait devant la copie seule de 2,4 points à une étape, et de 0,8 seulement à la suivante.
 
 ## Comment il apprend
@@ -72,9 +74,9 @@ Ici, il n'y a pas de parties jouées par des gens pour apprendre. Des agents d'I
 ## Ce qu'il faut garder en tête
 
 - **Tout est simulé.** Aucun combat d'ici n'a été comparé à un vrai combat dans le jeu.
-- **Il bat nos scripts à cet examen, ce qui n'en fait pas le meilleur joueur partout.** Il a 1,9 point d'avance sur ceux dont il a appris (−0,3 à 4,0), et 1,1 sur les scripts améliorés (−1,0 à 3,2) : d'autres attaques pourraient inverser l'ordre.
-- **À notre test habituel, les scripts restent devant** : 86,6 % contre 83,9 %, sur 5 320 attaques plus ordinaires dans d'autres villages, avec les 90 armées (2,7 points, 1,2 à 4,3). La plus grande part de l'écart vient de l'HDV 19. Les scripts ont été mis au point en partie sur ces villages.
-- **À quelle vitesse il progresse encore est moins clair.** Sur ces mêmes 150 000 combats, nos bilans sur d'autres villages voient 1,4 point (± 1,4), et non 4,5.
+- **Il bat nos scripts à cet examen, ce qui n'en fait pas le meilleur joueur partout.** Il a 4,6 points d'avance sur ceux dont il a appris (2,5 à 6,7), et 3,9 sur les scripts améliorés (1,8 à 6,0).
+- **À notre dernier test habituel, les scripts étaient devant, dans la marge d'erreur** : 86,6 % contre 85,1 %, sur 5 320 attaques plus ordinaires dans d'autres villages, avec les 90 armées (1,5 point, −0,1 à 3,0). C'était après 602 024 combats, avant la correction. Les scripts ont été mis au point en partie sur ces villages.
+- **On ne sait pas s'il apprend encore de ses propres combats.** Depuis 301 012 d'entre eux, aucun de nos bilans sur d'autres villages n'a établi de gain.
 - **Le test direct départage deux réseaux, pas deux réglages.** Les petits pas sont devant de 6,5 points (± 1,3), mais chacun n'a été entraîné qu'une fois, et l'autre entraînement était dans un creux. Ce test n'a ni village au-dessus du niveau de l'armée, ni attaque de ligue Légende : ses notes ne se comparent pas à celles de l'examen.
 - **Personne à l'extérieur ne peut vérifier ces notes**, car notre examen reste fermé. [Le papier](paper/README.fr.md) donne les autres limites.
 
