@@ -36,6 +36,8 @@
 
 **The last 3.1 points (1.1 to 5.1) mix two things:** 150,000 more battles, and a correction of its sight, on 29 December. Until then, a fallen hero vanished from what it sees, and it often cast its Revive spell far from the place. A small fixed part, fitted on Revive spells cast by our scripts, now shows it where its heroes fell. The gain is clear only on the 617 attacks with this spell: 5.5 points (1.5 to 9.6), against 2.0 (−0.3 to 4.3) on the others.
 
+<!-- PLACE note 900 000 -->
+
 The Standard level is an ordinary attack. The others change the army, compose a new one, go one Town Hall above, or play by the rules of the Legend League. The five are always shown together:
 
 | Level | The attack | After copying | After 450,488 battles of its own | After 601,000 | After 750,496 | The scripts |
@@ -70,6 +72,21 @@ There are no games by people to learn from here. So AI agents write attack scrip
 
 <p align="center"><img src="docs/images/four-views.png" width="560" alt="The same simulated battle drawn four times from above: the paths of the heroes, the danger on each tile, the shots at second 16, and where the army lost its health"></p>
 <p align="center"><sub>How a script's battle is read, to understand what went wrong and improve it: the paths of the heroes, the danger on each tile, who shoots at whom, and where the army took its losses.</sub></p>
+
+## What comes next
+
+These are leads, not results: none has been measured on the examination. Each will stay only if a test on other villages shows a gain.
+
+- **Precise tools.** The network would decide what to do and when. Small programs would work out the exact tile: opening a side, sending a hero on a charge, placing a Freeze Spell.
+- **A better teacher.** A player that rehearses its attacks in the simulator finds wins that the network misses alone. The network would learn from them, above all in the Legend League. A first, small attempt brought no gain.
+- **Better eyes.** A truer map of what each defence covers, and villages turned or mirrored, so that it learns a situation rather than a direction.
+
+**Already tried, without a gain we could see:**
+
+- **More chance in its moves.** The network wins less often when it draws its moves by chance than when it plays the one it prefers.
+- **A larger network.** Short trials showed nothing. We have not tried a long one.
+
+<!-- PLACE concours -->
 
 ## What to keep in mind
 

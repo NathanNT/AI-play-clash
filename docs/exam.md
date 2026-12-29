@@ -200,6 +200,8 @@ Thirteen so far for networks, all listed here. The four in bold are on the home 
 | 28 | **the same training, after 601,000 attacks** | 60.2 % (57.8–62.5) |
 | 29 | **the same training, after 750,496 attacks, with a correction of its sight** | 63.2 % (60.9–65.6) |
 
+<!-- PLACE note 900 000 -->
+
 - **The first training, with larger steps, has not shown a gain.** After 150,504 attacks, it stood 2.4 points above the finished copy (0.3 to 4.6). The next stage did not confirm it: no visible gap. Among several openings, one gap of this size can come from luck alone. This training has since stopped by itself, after 375,732 attacks, by a rule set before it started.
 - **The second training stands 10.1 points above the finished copy** (7.9 to 12.3). It left from the network of 150,504 attacks. After 301,012, it stood 2.8 points above the finished copy (0.8 to 4.9). After 450,488, it stood 7.3 points above it (5.1 to 9.5), and 4.5 above itself at 301,012 (2.5 to 6.5). After 601,000, no gap showed with itself at 450,488 (−0.3 point, −2.4 to 1.7). After 750,496, with the correction, it stands 3.1 points above itself at 601,000 (1.1 to 5.1).
 - **The correction entered on 29 December, after 675,752 attacks.** Until then, a fallen hero vanished from what the network sees, and it often cast its Revive spell far from the place. A small part, fitted on Revive spells cast by our scripts and fixed since, now shows it where its heroes fell. It only changes where this spell lands. It was tested first, on other villages. No rule written in advance planned it: we decided on it on 28 December, knowing the score at 450,488, before any corrected network was graded.

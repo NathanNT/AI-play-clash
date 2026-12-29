@@ -36,6 +36,8 @@
 
 **Les 3,1 derniers points (1,1 à 5,1) mélangent deux choses :** 150 000 combats de plus, et une correction de sa vue, le 29 décembre. Jusque-là, un héros tombé disparaissait de ce qu'il voit, et il lançait souvent son sort de Réanimation loin de l'endroit. Une petite pièce fixe, ajustée sur des Réanimations lancées par nos scripts, lui montre maintenant où ses héros sont tombés. Le gain n'est net que sur les 617 attaques avec ce sort : 5,5 points (1,5 à 9,6), contre 2,0 (−0,3 à 4,3) sur les autres.
 
+<!-- PLACE note 900 000 -->
+
 Le niveau Standard est une attaque ordinaire. Les autres changent l'armée, en composent une nouvelle, montent d'un HDV, ou suivent les règles de la ligue Légende. Les cinq sont toujours montrés ensemble :
 
 | Niveau | L'attaque | Après la copie | Après 450 488 combats à lui | Après 601 000 | Après 750 496 | Les scripts |
@@ -70,6 +72,21 @@ Ici, il n'y a pas de parties jouées par des gens pour apprendre. Des agents d'I
 
 <p align="center"><img src="docs/images/four-views.png" width="560" alt="Le même combat simulé, dessiné quatre fois vu du dessus : les chemins des héros, le danger de chaque case, les tirs à la seconde 16, et où l'armée a perdu sa vie"></p>
 <p align="center"><sub>Comment on lit le combat d'un script, pour comprendre ce qui a raté et l'améliorer : les chemins des héros, le danger de chaque case, qui tire sur qui, et où l'armée a pris ses dégâts.</sub></p>
+
+## Et ensuite
+
+Ce sont des pistes, pas des résultats : aucune n'a été mesurée à l'examen. Chacune ne restera que si un test, sur d'autres villages, montre un gain.
+
+- **Des outils précis.** Le réseau déciderait quoi faire et quand. De petits programmes calculeraient la case exacte : ouvrir un côté, lancer un héros en charge, poser un sort de Gel.
+- **Un meilleur professeur.** Un joueur qui répète ses attaques dans le simulateur trouve des victoires que le réseau manque seul. Le réseau apprendrait d'elles, surtout en ligue Légende. Un premier essai, petit, n'a rien donné.
+- **De meilleurs yeux.** Une carte plus juste de ce que chaque défense couvre, et des villages tournés ou en miroir, pour qu'il apprenne une situation et non une direction.
+
+**Déjà essayé, sans gain visible :**
+
+- **Plus de hasard dans ses gestes.** Le réseau gagne moins souvent quand il tire ses gestes au sort que quand il joue celui qu'il préfère.
+- **Un réseau plus gros.** Des essais courts n'ont rien montré. Nous n'en avons pas fait de long.
+
+<!-- PLACE concours -->
 
 ## Ce qu'il faut garder en tête
 
