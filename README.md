@@ -7,7 +7,7 @@
 
 <p align="center"><a href="README.fr.md">Français</a> · <a href="docs/results.md">All the results</a> · <a href="paper/">The paper</a> · <a href="DISCLAIMER.md">Disclaimer</a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/headline-dark.svg"><img src="docs/images/headline-light.svg" width="620" alt="80 % of its attacks destroy the whole village, at equal level"></picture></p>
+<h3 align="center">80 % of its attacks destroy the whole village, at equal level</h3>
 
 <p align="center"><sub>512 simulated attacks, one attempt each, hidden traps, villages it never learned from. An army that players really use, against a village of the same Town Hall. 93 % take at least two stars. This is the easiest level of our examination, and our scripts do as well there.</sub></p>
 
@@ -15,14 +15,18 @@
 
 **It wins 63.2 % of 2,048 attacks, and more than one in four is very hard.** An attack is won when nothing is left standing, which the game calls three stars.
 
+<div align="center">
+
 | What it faces | Attacks | The network | The scripts |
-|---|---:|---:|---:|
+|:---|---:|---:|---:|
 | **Ordinary**, an army and a village of the same level | 512 | 80 % | 80 % |
 | **Varied**, a changed army or castle | 673 | 79 % | 74 % |
 | **Unfamiliar**, an army made up by a program | 295 | 71 % | 63 % |
 | **Hard**, a village one Town Hall above | 328 | 24 % | 20 % |
 | **Ranked**, the Legend League, with stronger defences and weaker heroes | 240 | 28 % | 17 % |
 | **All** | **2,048** | **63.2 %** | **58.6 %** |
+
+</div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars-dark.svg"><img src="docs/images/bars-light.svg" width="380" alt="The network after 750,000 battles, 63.2 % of three stars. The scripts it learned from, 58.6 %."></picture></p>
 <p align="center"><sub>Training did not do it alone. On 29 December, we added a small part that shows the network where its heroes fell.</sub></p>
@@ -35,14 +39,18 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 **Before it attacks, the final player rehearses.** It guesses what the village hides, tries several plans in the simulator, some from the network and some from the scripts, and keeps the one that wins most often. Then it attacks once, and only that attack counts.
 
+<div align="center">
+
 | What it faces | The network alone | 8 tries | 32 tries | 128 tries |
-|---|---:|---:|---:|---:|
+|:---|---:|---:|---:|---:|
 | **Ordinary** | 80 % | soon | soon | soon |
 | **Varied** | 79 % | soon | soon | soon |
 | **Unfamiliar** | 71 % | soon | soon | soon |
 | **Hard** | 24 % | soon | soon | soon |
 | **Ranked** | 28 % | soon | soon | soon |
 | **All** | **63.2 %** | **soon** | **soon** | **soon** |
+
+</div>
 
 ### Why beating the scripts means something
 

@@ -7,7 +7,7 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="docs/results.fr.md">Tous les résultats</a> · <a href="paper/README.fr.md">Le papier</a> · <a href="DISCLAIMER.fr.md">Avertissement</a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/headline.fr-dark.svg"><img src="docs/images/headline.fr-light.svg" width="620" alt="80 % de ses attaques détruisent tout le village, à niveau égal"></picture></p>
+<h3 align="center">80 % de ses attaques détruisent tout le village, à niveau égal</h3>
 
 <p align="center"><sub>512 attaques simulées, un seul essai chacune, pièges cachés, villages jamais appris. Une armée que les joueurs utilisent vraiment, contre un village du même HDV. 93 % font au moins deux étoiles. C'est le niveau le plus facile de notre examen, et nos scripts y font aussi bien.</sub></p>
 
@@ -15,14 +15,18 @@
 
 **Il gagne 63,2 % des 2 048 attaques, et plus d'une sur quatre est très dure.** Une attaque est gagnée quand plus rien ne tient debout, ce que le jeu appelle trois étoiles.
 
+<div align="center">
+
 | Ce qu'il affronte | Attaques | Le réseau | Les scripts |
-|---|---:|---:|---:|
+|:---|---:|---:|---:|
 | **Ordinaire**, une armée et un village du même niveau | 512 | 80 % | 80 % |
 | **Varié**, une armée ou un château modifié | 673 | 79 % | 74 % |
 | **Inconnu**, une armée inventée par un programme | 295 | 71 % | 63 % |
 | **Difficile**, un village un HDV au-dessus | 328 | 24 % | 20 % |
 | **Classé**, la ligue Légende, défenses renforcées et héros affaiblis | 240 | 28 % | 17 % |
 | **Tout** | **2 048** | **63,2 %** | **58,6 %** |
+
+</div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars.fr-dark.svg"><img src="docs/images/bars.fr-light.svg" width="380" alt="Le réseau après 750 000 combats, 63,2 % de trois étoiles. Les scripts dont il a appris, 58,6 %."></picture></p>
 <p align="center"><sub>L'entraînement n'a pas tout fait. Le 29 décembre, nous avons ajouté une petite pièce qui montre au réseau où ses héros sont tombés.</sub></p>
@@ -35,14 +39,18 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 **Avant d'attaquer, le joueur final s'exerce.** Il imagine ce que le village cache, essaie plusieurs plans dans le simulateur, certains du réseau et d'autres des scripts, et garde celui qui gagne le plus souvent. Puis il attaque une seule fois, et seule cette attaque compte.
 
+<div align="center">
+
 | Ce qu'il affronte | Le réseau seul | 8 essais | 32 essais | 128 essais |
-|---|---:|---:|---:|---:|
+|:---|---:|---:|---:|---:|
 | **Ordinaire** | 80 % | bientôt | bientôt | bientôt |
 | **Varié** | 79 % | bientôt | bientôt | bientôt |
 | **Inconnu** | 71 % | bientôt | bientôt | bientôt |
 | **Difficile** | 24 % | bientôt | bientôt | bientôt |
 | **Classé** | 28 % | bientôt | bientôt | bientôt |
 | **Tout** | **63,2 %** | **bientôt** | **bientôt** | **bientôt** |
+
+</div>
 
 ### Pourquoi battre les scripts veut dire quelque chose
 
