@@ -24,7 +24,7 @@ The home page gives the essentials. This one keeps everything: every level with 
 **A single network does all of this.** It has 4 million parameters, and plays the 90 armies it learned, from Town Hall 4 to 19. With new armies, composed by a program, it still gets 71 % of three stars.
 
 > [!NOTE]
-> **Training in progress.** These are its best results so far, read on 29 December 2026. They will change. The next step, rehearsing each attack in the simulator before playing it, is in progress and not counted here.
+> **The training is over.** These scores are the network alone, read on 29 December 2026. The final player, which rehearses each attack in the simulator first, [comes further down](#the-final-player-with-rehearsal).
 
 ## The whole examination
 
@@ -49,9 +49,24 @@ The Standard level is an ordinary attack. The others change the army, compose a 
 | **Legend** | the rules of the Legend League | 18 %<br>(14–23) | 27 %<br>(20–33) | 28 %<br>(23–34) | 28 %<br>(23–34) | 17 %<br>(13–21) |
 | **All** | 2,048 attacks | **53.2 %**<br>(50.6⁠–⁠55.8) | **60.5 %**<br>(58.2⁠–⁠62.8) | **60.2 %**<br>(57.8⁠–⁠62.5) | **63.2 %**<br>(60.9⁠–⁠65.6) | **58.6 %**<br>(56.4⁠–⁠61.1) |
 
-<sub>Share of three-star attacks, 95 % interval in brackets. The network is the same, shown at four moments, the last one with the correction. An earlier training, with larger steps, was at 54.0 % after 300,996 battles, and has since stopped: <a href="exam.md#the-openings-of-our-own-examination">every score we took is listed</a>. Nobody, scripts included, tries an attack in the simulator before playing it.</sub>
+<sub>Share of three-star attacks, 95 % interval in brackets. The network is the same, shown at four moments, the last one with the correction. An earlier training, with larger steps, was at 54.0 % after 300,996 battles, and has since stopped: <a href="exam.md#the-openings-of-our-own-examination">every score we took is listed</a>. In this table, nobody, scripts included, tries an attack in the simulator before playing it.</sub>
 
 **Its clearest lead is in the Legend League,** 28 % against 17 %. It is also ahead at the Varied level, 79 % against 74 %, less certainly. At the other three, the examination does not clearly separate them.
+
+## The final player, with rehearsal
+
+The same 2,048 attacks, read once on 30 December 2026. Each number of tries is a ceiling, and the player stops early when it is nearly sure to win. Only the attack that follows counts.
+
+| Level | The network alone | Up to 8 tries | Up to 32 tries | Up to 128 tries |
+|---|---:|---:|---:|---:|
+| **Standard** | 80 % | 88 % | 90 % | 90 % |
+| **Varied** | 79 % | 81 % | 85 % | 86 % |
+| **Unfamiliar** | 71 % | 76 % | 81 % | 80 % |
+| **Hard** | 24 % | 26 % | 36 % | 35 % |
+| **Legend** | 28 % | 29 % | 37 % | 45 % |
+| **All** | **63.2 %**<br>(60.9–65.6) | **67.2 %**<br>(65.0–69.4) | **72.1 %**<br>(70.1–74.1) | **73.0 %**<br>(71.1–75.1) |
+
+**Rehearsing adds 9.8 points with 128 tries** (7.6 to 12.0). The examination does not separate 128 tries from 32, one point apart (−0.4 to 2.4). On other villages, letting the player choose its army for each one brought nothing over the best army for the Town Hall (−0.2, from −1.9 to 1.4).
 
 ## The recipe
 

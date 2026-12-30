@@ -24,7 +24,7 @@ La page d'accueil donne l'essentiel. Celle-ci garde tout : chaque niveau avec sa
 **Un seul réseau fait tout cela.** Il a 4 millions de paramètres, et joue les 90 armées qu'il a apprises, de l'HDV 4 à l'HDV 19. Avec des armées nouvelles, composées par un programme, il fait encore 71 % de trois étoiles.
 
 > [!NOTE]
-> **Entraînement en cours.** Ce sont ses meilleurs résultats jusqu'ici, lus le 29 décembre 2026. Ils vont changer. L'étape suivante, répéter chaque attaque dans le simulateur avant de la jouer, est en cours et n'est pas comptée ici.
+> **L'entraînement est fini.** Ces notes sont celles du réseau seul, lues le 29 décembre 2026. Le joueur final, qui répète d'abord chaque attaque dans le simulateur, [vient plus bas](#le-joueur-final-avec-répétition).
 
 ## L'examen entier
 
@@ -49,9 +49,24 @@ Le niveau Standard est une attaque ordinaire. Les autres changent l'armée, en c
 | **Légende** | les règles de la ligue Légende | 18 %<br>(14–23) | 27 %<br>(20–33) | 28 %<br>(23–34) | 28 %<br>(23–34) | 17 %<br>(13–21) |
 | **Tout** | 2 048 attaques | **53,2 %**<br>(50,6⁠–⁠55,8) | **60,5 %**<br>(58,2⁠–⁠62,8) | **60,2 %**<br>(57,8⁠–⁠62,5) | **63,2 %**<br>(60,9⁠–⁠65,6) | **58,6 %**<br>(56,4⁠–⁠61,1) |
 
-<sub>Part des attaques à trois étoiles, intervalle à 95 % entre parenthèses. C'est le même réseau, montré à quatre moments, le dernier avec la correction. Un entraînement plus ancien, à plus grands pas, était à 54,0 % après 300 996 combats, et s'est arrêté depuis : <a href="exam.fr.md#les-ouvertures-de-notre-propre-examen">toutes les notes prises sont dans cette liste</a>. Personne, scripts compris, n'essaie une attaque dans le simulateur avant de la jouer.</sub>
+<sub>Part des attaques à trois étoiles, intervalle à 95 % entre parenthèses. C'est le même réseau, montré à quatre moments, le dernier avec la correction. Un entraînement plus ancien, à plus grands pas, était à 54,0 % après 300 996 combats, et s'est arrêté depuis : <a href="exam.fr.md#les-ouvertures-de-notre-propre-examen">toutes les notes prises sont dans cette liste</a>. Dans ce tableau, personne, scripts compris, n'essaie une attaque dans le simulateur avant de la jouer.</sub>
 
 **Son avance la plus nette est en ligue Légende,** 28 % contre 17 %. Il est aussi devant au niveau Varié, 79 % contre 74 %, mais c'est moins sûr. Aux trois autres, l'examen ne les départage pas nettement.
+
+## Le joueur final, avec répétition
+
+Les mêmes 2 048 attaques, lues une seule fois le 30 décembre 2026. Chaque nombre d'essais est un plafond, et le joueur s'arrête avant quand il est presque sûr de gagner. Seule l'attaque qui suit compte.
+
+| Niveau | Le réseau seul | Jusqu'à 8 essais | Jusqu'à 32 essais | Jusqu'à 128 essais |
+|---|---:|---:|---:|---:|
+| **Standard** | 80 % | 88 % | 90 % | 90 % |
+| **Varié** | 79 % | 81 % | 85 % | 86 % |
+| **Inconnu** | 71 % | 76 % | 81 % | 80 % |
+| **Difficile** | 24 % | 26 % | 36 % | 35 % |
+| **Légende** | 28 % | 29 % | 37 % | 45 % |
+| **Tout** | **63,2 %**<br>(60,9–65,6) | **67,2 %**<br>(65,0–69,4) | **72,1 %**<br>(70,1–74,1) | **73,0 %**<br>(71,1–75,1) |
+
+**Répéter apporte 9,8 points avec 128 essais** (7,6 à 12,0). L'examen ne départage pas 128 essais et 32, à un point d'écart (−0,4 à 2,4). Sur d'autres villages, laisser le joueur choisir son armée pour chacun n'a rien apporté de plus que la meilleure armée de l'HDV (−0,2, de −1,9 à 1,4).
 
 ## La recette
 

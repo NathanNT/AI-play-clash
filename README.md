@@ -37,15 +37,14 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 **Before it attacks, the final player rehearses.** It guesses what the village hides, tries several plans in the simulator, some from the network and some from the scripts, and keeps the one that wins most often. Then it attacks once, and only that attack counts.
 
-It can get its army in three ways, close to the ways people play.
+**With 128 tries, it goes from 63 % to 73 % of three stars, and from 28 % to 45 % in ranked play.** The network, the scripts and the simulator work together here.
 
 <div align="center">
 
-| How the army is picked | The network alone | 8 tries | 32 tries | 128 tries |
+| How the army is picked | The network alone | Up to 8 tries | Up to 32 tries | Up to 128 tries |
 |:---|---:|---:|---:|---:|
-| **Imposed**, an army it did not pick, as in the examination above | 63.2 % | soon | soon | soon |
+| **Imposed**, an army it did not pick, as in the examination above | 63.2 % | 67.2 % | 72.1 % | **73.0 %** |
 | **Meta**, the best army for the Town Hall, picked before seeing the village, as in ranked play | soon | soon | soon | soon |
-| **Chosen**, an army picked for this very village, as in a clan war | soon | soon | soon | soon |
 
 </div>
 
@@ -85,16 +84,16 @@ This is what our trials suggest, though each was run only once.
 
 There, the 1,000 best take three stars in about 61 % of the attacks counted by public player statistics, read online in late December 2026. At the Legend level of our examination, which mixes Legend I, II and III, the network alone reaches 28 %, and much less in Legend I. These figures do not compare directly. The villages, Town Halls and armies differ, and ours come from a simulator.
 
-1. **Rehearse in the simulator before attacking.** In progress.
-2. **Learn from the best players.** We read their attacks from recorded videos, replay them in the simulator, then look for something better. In progress on a first attack, not proven reliable yet.
+1. **Rehearse in the simulator before attacking.** Done, 9.8 points more.
+2. **Learn from the best players.** We read their attacks from recorded videos, replay them in the simulator, then look for something better. On a first attack, the simulator took our copy from 50 % to 75 % of three stars. Our copies are not proven faithful yet.
 3. **Learn from one generation to the next.** Helped by the simulator, a model finds attacks it could not play alone. The next model learns them until they come naturally, then goes further. To do.
-4. **Choose the army for each village.** To do.
+4. **Choose the army for each village.** Tried once, no gain over the best army for the Town Hall.
 
 ## Good to know
 
 - **Everything is simulated.** We are only starting to compare our battles with real ones.
 - **Nobody outside can check these scores.** Our examination, the network and its training code stay private.
-- **Training goes on, without a proven gain elsewhere.** On other villages, our reviews have established none since 300,000 battles.
+- **Training is over.** It went on to 900,000 battles, and the last 150,000 brought nothing we could see.
 - **It does not beat our scripts everywhere.** At our last test on more ordinary attacks, before the correction, they were slightly ahead, within the margin of error.
 
 ## Try it

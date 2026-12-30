@@ -37,15 +37,14 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 **Avant d'attaquer, le joueur final s'exerce.** Il imagine ce que le village cache, essaie plusieurs plans dans le simulateur, certains du réseau et d'autres des scripts, et garde celui qui gagne le plus souvent. Puis il attaque une seule fois, et seule cette attaque compte.
 
-Son armée peut être choisie de trois façons, proches des façons de jouer.
+**Avec 128 essais, il passe de 63 % à 73 % de trois étoiles, et de 28 % à 45 % en classé.** Le réseau, les scripts et le simulateur travaillent ici ensemble.
 
 <div align="center">
 
-| Comment l'armée est choisie | Le réseau seul | 8 essais | 32 essais | 128 essais |
+| Comment l'armée est choisie | Le réseau seul | Jusqu'à 8 essais | Jusqu'à 32 essais | Jusqu'à 128 essais |
 |:---|---:|---:|---:|---:|
-| **Imposée**, une armée qu'il n'a pas choisie, comme dans l'examen plus haut | 63,2 % | bientôt | bientôt | bientôt |
+| **Imposée**, une armée qu'il n'a pas choisie, comme dans l'examen plus haut | 63,2 % | 67,2 % | 72,1 % | **73,0 %** |
 | **Méta**, la meilleure armée de l'HDV, prise avant de voir le village, comme en classé | bientôt | bientôt | bientôt | bientôt |
-| **Choisie**, une armée prise pour ce village précis, comme en guerre de clans | bientôt | bientôt | bientôt | bientôt |
 
 </div>
 
@@ -85,16 +84,16 @@ Nos essais le suggèrent, mais chacun n'a été fait qu'une fois.
 
 Les 1 000 meilleurs y font trois étoiles dans environ 61 % des attaques comptées par des statistiques publiques de joueurs, relevées en ligne fin décembre 2026. Au niveau Légende de notre examen, qui mélange les Légendes I, II et III, le réseau seul en fait 28 %, et bien moins en Légende I. Ces chiffres se comparent mal. Les villages, les HDV et les armées diffèrent, et les nôtres viennent d'un simulateur.
 
-1. **S'exercer au simulateur avant d'attaquer.** En cours.
-2. **Apprendre des meilleurs joueurs.** On lit leurs attaques dans des vidéos enregistrées, on les rejoue dans le simulateur, puis on cherche mieux. En cours sur une première attaque, pas encore prouvé fiable.
+1. **S'exercer au simulateur avant d'attaquer.** Fait, 9,8 points de plus.
+2. **Apprendre des meilleurs joueurs.** On lit leurs attaques dans des vidéos enregistrées, on les rejoue dans le simulateur, puis on cherche mieux. Sur une première attaque, le simulateur a fait passer notre copie de 50 % à 75 % de trois étoiles. Nos copies ne sont pas encore prouvées fidèles.
 3. **Apprendre d'une génération à l'autre.** Aidé du simulateur, un modèle trouve des attaques qu'il ne savait pas jouer seul. Le suivant les apprend jusqu'à les faire naturellement, puis va plus loin. À faire.
-4. **Choisir l'armée selon le village.** À faire.
+4. **Choisir l'armée selon le village.** Essayé une fois, rien de plus que la meilleure armée de l'HDV.
 
 ## À savoir
 
 - **Tout est simulé.** Nous commençons à peine à comparer nos combats à de vrais.
 - **Personne à l'extérieur ne peut vérifier ces notes.** Notre examen, le réseau et son code d'apprentissage restent privés.
-- **L'entraînement continue, sans gain prouvé ailleurs.** Sur d'autres villages, nos bilans n'en ont établi aucun depuis 300 000 combats.
+- **L'entraînement est fini.** Il est allé jusqu'à 900 000 combats, et les 150 000 derniers n'ont rien apporté de visible.
 - **Il ne bat pas nos scripts partout.** À notre dernier test sur des attaques plus ordinaires, avant la correction, ils étaient un peu devant, dans la marge d'erreur.
 
 ## Essayer
