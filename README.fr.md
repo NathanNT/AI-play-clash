@@ -33,7 +33,7 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 ### Le joueur final, le même examen après s'être exercé
 
-**Avant d'attaquer, le joueur final s'exerce.** Il imagine ce que le village cache, essaie plusieurs plans dans le simulateur, certains du réseau et d'autres des scripts, et garde celui qui gagne le plus souvent. Puis il attaque une seule fois, pour de vrai, comme tout le monde.
+**Avant d'attaquer, le joueur final s'exerce.** Il imagine ce que le village cache, essaie plusieurs plans dans le simulateur, certains du réseau et d'autres des scripts, et garde celui qui gagne le plus souvent. Puis il attaque une seule fois, et seule cette attaque compte.
 
 | Ce qu'il affronte | Le réseau seul | 8 essais | 32 essais | 128 essais |
 |---|---:|---:|---:|---:|

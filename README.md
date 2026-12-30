@@ -33,7 +33,7 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 ### The final player, the same examination after rehearsing
 
-**Before it attacks, the final player rehearses.** It guesses what the village hides, tries several plans in the simulator, some from the network and some from the scripts, and keeps the one that wins most often. Then it attacks once, for real, like everyone else.
+**Before it attacks, the final player rehearses.** It guesses what the village hides, tries several plans in the simulator, some from the network and some from the scripts, and keeps the one that wins most often. Then it attacks once, and only that attack counts.
 
 | What it faces | The network alone | 8 tries | 32 tries | 128 tries |
 |---|---:|---:|---:|---:|
