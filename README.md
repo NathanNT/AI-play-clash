@@ -29,7 +29,17 @@
 
 <!-- PLACE note 900 000 -->
 
-The scripts are programs written by AI agents, one for each kind of army, and the network learned from them. Improved since, they reach 59.4 %. The network leads by 4.6 points, give or take 2.1, and most clearly in ranked play. [Every score, with its margin](docs/results.md).
+The network leads by 4.6 points, give or take 2.1, and most clearly in ranked play. [Every score, with its margin](docs/results.md).
+
+### Why beating the scripts means something
+
+**The scripts are strong players.** Each one is a program that plays a single kind of army, and only that one. AI agents spent about 500 hours on them in two weeks, writing them, watching them lose, finding out why and trying again.
+
+- At equal level, they destroy the whole village 80 % of the time, without knowing where the traps are.
+- On the whole examination, they win 58.6 % of the attacks. A simple attack, the same for every army, wins 16 %.
+- The network learned from them, then went past them, alone with all 90 armies.
+
+<sub>The hours add up the work of about 95 agents, tests included. The scripts were improved after the network learned from them, and now reach 59.4 %.</sub>
 
 ## How it learns
 

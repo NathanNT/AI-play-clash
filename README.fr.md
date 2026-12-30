@@ -29,7 +29,17 @@
 
 <!-- PLACE note 900 000 -->
 
-Les scripts sont des programmes écrits par des agents d'IA, un par type d'armée, et le réseau a appris d'eux. Améliorés depuis, ils font 59,4 %. Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les notes et leurs marges](docs/results.fr.md).
+Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les notes et leurs marges](docs/results.fr.md).
+
+### Pourquoi battre les scripts veut dire quelque chose
+
+**Les scripts sont de bons joueurs.** Chacun est un programme qui joue un seul type d'armée, et rien d'autre. Des agents d'IA y ont passé environ 500 heures en deux semaines, à les écrire, à les regarder perdre, à comprendre pourquoi et à recommencer.
+
+- À niveau égal, ils détruisent tout le village dans 80 % des cas, sans savoir où sont les pièges.
+- Sur l'examen entier, ils gagnent 58,6 % des attaques. Une attaque simple, la même pour toutes les armées, en gagne 16 %.
+- Le réseau a appris d'eux, puis il les a dépassés, seul avec les 90 armées.
+
+<sub>Les heures additionnent le travail d'environ 95 agents, tests compris. Les scripts ont été améliorés après que le réseau a appris d'eux, et font maintenant 59,4 %.</sub>
 
 ## Comment il apprend
 
