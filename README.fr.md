@@ -7,13 +7,9 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="docs/results.fr.md">Tous les résultats</a> · <a href="paper/README.fr.md">Le papier</a> · <a href="DISCLAIMER.fr.md">Avertissement</a></p>
 
-## Sur une attaque ordinaire
+<h2 align="center">80 % de ses attaques détruisent tout le village, à niveau égal</h2>
 
-<h3 align="center">80 % de ses attaques détruisent tout le village</h3>
-
-<p align="center">Une armée que les joueurs utilisent vraiment, contre un village du même HDV qu'il n'a jamais appris.<br>Un seul essai, pièges cachés. 93 % de ses attaques font au moins deux étoiles.</p>
-
-C'est le niveau le plus facile de notre examen, et nos scripts y font aussi bien. L'écart se voit quand ça devient plus dur.
+<p align="center"><sub>512 attaques simulées, un seul essai chacune, pièges cachés, villages jamais appris. Une armée que les joueurs utilisent vraiment, contre un village du même HDV. 93 % font au moins deux étoiles. C'est le niveau le plus facile de notre examen, et nos scripts y font aussi bien.</sub></p>
 
 ## Sur l'examen entier
 

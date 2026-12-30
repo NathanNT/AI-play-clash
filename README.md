@@ -7,13 +7,9 @@
 
 <p align="center"><a href="README.fr.md">Français</a> · <a href="docs/results.md">All the results</a> · <a href="paper/">The paper</a> · <a href="DISCLAIMER.md">Disclaimer</a></p>
 
-## On an ordinary attack
+<h2 align="center">80 % of its attacks destroy the whole village, at equal level</h2>
 
-<h3 align="center">80 % of its attacks destroy the whole village</h3>
-
-<p align="center">An army that players really use, against a village of the same Town Hall that it never learned from.<br>One attempt, hidden traps. 93 % of its attacks take at least two stars.</p>
-
-That is the easiest level of our examination, and our scripts do as well there. The gap shows when it gets harder.
+<p align="center"><sub>512 simulated attacks, one attempt each, hidden traps, villages it never learned from. An army that players really use, against a village of the same Town Hall. 93 % take at least two stars. This is the easiest level of our examination, and our scripts do as well there.</sub></p>
 
 ## On the whole examination
 
