@@ -54,12 +54,17 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 **The scripts are strong players.** Each one is a program that plays a single kind of army, and only that one. AI agents spent about 500 hours (cumulative) on them in two weeks, writing them, watching them lose, finding out why and trying again.
 
+**Time is what counted most.** The first scripts were written quickly, and they were weak. On our control villages, they went from 43 % to 82 % of three stars. The agents also had tools made for this, to play thousands of battles and to see why one was lost.
+
 - At equal level, they destroy the whole village 80 % of the time, without knowing where the traps are.
 - On the whole examination, they win 58.6 % of the attacks. A simple attack, the same for every army, wins 16 %.
 - They gave the network nearly 200,000 example attacks to learn from. A plan is kept only if it wins at least six new battles out of eight.
 - The network learned from them, then went past them, alone with all 90 armies.
 
-<sub>The hours add up the work of about 95 agents, tests included. The scripts were improved after the network learned from them, and now reach 59.4 %.</sub>
+<sub>The hours add up the work of about 95 agents, tests included. The 43 % and 82 % come from 81 armies, on villages that also helped to choose the scripts, and part of the rise comes from corrections to the simulator and the armies. The scripts were improved after the network learned from them, and now reach 59.4 %.</sub>
+
+<p align="center"><img src="docs/images/four-views.png" width="620" alt="The same simulated battle drawn four times from above, with the paths of the heroes, the danger on each tile, the shots at second 16, and where the army lost its health"></p>
+<p align="center"><sub>How the agents read a battle. The paths of the heroes, the danger on each tile, who shoots at whom, and where the army took its losses.</sub></p>
 
 ## How it learns
 

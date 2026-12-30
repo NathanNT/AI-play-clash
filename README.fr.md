@@ -54,12 +54,17 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 **Les scripts sont de bons joueurs.** Chacun est un programme qui joue un seul type d'armée, et rien d'autre. Des agents d'IA y ont passé environ 500 heures (cumulées) en deux semaines, à les écrire, à les regarder perdre, à comprendre pourquoi et à recommencer.
 
+**C'est le temps qui a le plus compté.** Les premiers scripts, écrits vite, étaient faibles. Sur nos villages de contrôle, ils sont passés de 43 % à 82 % de trois étoiles. Les agents avaient aussi des outils faits pour ça, pour jouer des milliers de combats et voir pourquoi l'un d'eux est perdu.
+
 - À niveau égal, ils détruisent tout le village dans 80 % des cas, sans savoir où sont les pièges.
 - Sur l'examen entier, ils gagnent 58,6 % des attaques. Une attaque simple, la même pour toutes les armées, en gagne 16 %.
 - Ils ont donné au réseau près de 200 000 attaques d'exemple à apprendre. Un plan n'est gardé que s'il gagne au moins six nouveaux combats sur huit.
 - Le réseau a appris d'eux, puis il les a dépassés, seul avec les 90 armées.
 
-<sub>Les heures additionnent le travail d'environ 95 agents, tests compris. Les scripts ont été améliorés après que le réseau a appris d'eux, et font maintenant 59,4 %.</sub>
+<sub>Les heures additionnent le travail d'environ 95 agents, tests compris. Les 43 % et 82 % viennent de 81 armées, sur des villages qui ont aussi servi à choisir les scripts, et une partie de la hausse vient de corrections du simulateur et des armées. Les scripts ont été améliorés après que le réseau a appris d'eux, et font maintenant 59,4 %.</sub>
+
+<p align="center"><img src="docs/images/four-views.png" width="620" alt="Le même combat simulé, dessiné quatre fois vu du dessus, avec les chemins des héros, le danger de chaque case, les tirs à la seconde 16, et où l'armée a perdu sa vie"></p>
+<p align="center"><sub>Comment les agents lisent un combat. Les chemins des héros, le danger de chaque case, qui tire sur qui, et où l'armée a pris ses dégâts.</sub></p>
 
 ## Comment il apprend
 
