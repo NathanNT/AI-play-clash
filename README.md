@@ -47,7 +47,7 @@ The model leads by 4.6 points, give or take 2.1, and most clearly in ranked play
 |:---|---:|---:|---:|---:|
 | **Imposed**, an army it did not pick, as in the examination above | 63.2 % | 67.2 % | 72.1 % | **73.0 %** |
 | **Meta**, the best army for the Town Hall, picked before seeing the village, as in ranked play | soon | soon | soon | soon |
-| **Chosen**, an army picked for this very village, as in a clan war. No gain in our test | as Meta | as Meta | as Meta | as Meta |
+| **Chosen**, an army picked for this very village, as in a clan war | soon | soon | soon | soon |
 
 </div>
 
@@ -90,7 +90,7 @@ There, the 1,000 best take three stars in about 61 % of the attacks counted by p
 1. **Rehearse in the simulator before attacking.** Done, 9.8 points more.
 2. **Learn from the best players.** We read their attacks from recorded videos, replay them in the simulator, then look for something better. On a first attack, the simulator took our copy from 50 % to 75 % of three stars. Our copies are not proven faithful yet.
 3. **Learn from one generation to the next.** Helped by the simulator, a model finds attacks it could not play alone. The next model learns them until they come naturally, then goes further. To do.
-4. **Choose the army for each village.** Tried once, no gain over the best army for the Town Hall.
+4. **Choose the army for each village.** A first method brought no proven gain. To improve.
 
 ## Good to know
 

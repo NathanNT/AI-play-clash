@@ -47,7 +47,7 @@ Le modèle a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 |:---|---:|---:|---:|---:|
 | **Imposée**, une armée qu'il n'a pas choisie, comme dans l'examen plus haut | 63,2 % | 67,2 % | 72,1 % | **73,0 %** |
 | **Méta**, la meilleure armée de l'HDV, prise avant de voir le village, comme en classé | bientôt | bientôt | bientôt | bientôt |
-| **Choisie**, une armée prise pour ce village précis, comme en guerre de clans. Aucun gain à notre test | comme Méta | comme Méta | comme Méta | comme Méta |
+| **Choisie**, une armée prise pour ce village précis, comme en guerre de clans | bientôt | bientôt | bientôt | bientôt |
 
 </div>
 
@@ -90,7 +90,7 @@ Les 1 000 meilleurs y font trois étoiles dans environ 61 % des attaques compté
 1. **S'exercer au simulateur avant d'attaquer.** Fait, 9,8 points de plus.
 2. **Apprendre des meilleurs joueurs.** On lit leurs attaques dans des vidéos enregistrées, on les rejoue dans le simulateur, puis on cherche mieux. Sur une première attaque, le simulateur a fait passer notre copie de 50 % à 75 % de trois étoiles. Nos copies ne sont pas encore prouvées fidèles.
 3. **Apprendre d'une génération à l'autre.** Aidé du simulateur, un modèle trouve des attaques qu'il ne savait pas jouer seul. Le suivant les apprend jusqu'à les faire naturellement, puis va plus loin. À faire.
-4. **Choisir l'armée selon le village.** Essayé une fois, rien de plus que la meilleure armée de l'HDV.
+4. **Choisir l'armée selon le village.** Une première méthode n'a pas apporté de gain prouvé. À améliorer.
 
 ## À savoir
 
