@@ -37,16 +37,15 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 **Before it attacks, the final player rehearses.** It guesses what the village hides, tries several plans in the simulator, some from the network and some from the scripts, and keeps the one that wins most often. Then it attacks once, and only that attack counts.
 
+It can get its army in three ways, close to the ways people play.
+
 <div align="center">
 
-| What it faces | The network alone | 8 tries | 32 tries | 128 tries |
+| How the army is picked | The network alone | 8 tries | 32 tries | 128 tries |
 |:---|---:|---:|---:|---:|
-| **Ordinary** | 80 % | soon | soon | soon |
-| **Varied** | 79 % | soon | soon | soon |
-| **Unfamiliar** | 71 % | soon | soon | soon |
-| **Hard** | 24 % | soon | soon | soon |
-| **Ranked** | 28 % | soon | soon | soon |
-| **All** | **63.2 %** | **soon** | **soon** | **soon** |
+| **Imposed**, an army it did not pick, as in the examination above | 63.2 % | soon | soon | soon |
+| **Meta**, the best army for the Town Hall, picked before seeing the village, as in ranked play | soon | soon | soon | soon |
+| **Chosen**, an army picked for this very village, as in a clan war | soon | soon | soon | soon |
 
 </div>
 

@@ -37,16 +37,15 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 **Avant d'attaquer, le joueur final s'exerce.** Il imagine ce que le village cache, essaie plusieurs plans dans le simulateur, certains du réseau et d'autres des scripts, et garde celui qui gagne le plus souvent. Puis il attaque une seule fois, et seule cette attaque compte.
 
+Son armée peut être choisie de trois façons, proches des façons de jouer.
+
 <div align="center">
 
-| Ce qu'il affronte | Le réseau seul | 8 essais | 32 essais | 128 essais |
+| Comment l'armée est choisie | Le réseau seul | 8 essais | 32 essais | 128 essais |
 |:---|---:|---:|---:|---:|
-| **Ordinaire** | 80 % | bientôt | bientôt | bientôt |
-| **Varié** | 79 % | bientôt | bientôt | bientôt |
-| **Inconnu** | 71 % | bientôt | bientôt | bientôt |
-| **Difficile** | 24 % | bientôt | bientôt | bientôt |
-| **Classé** | 28 % | bientôt | bientôt | bientôt |
-| **Tout** | **63,2 %** | **bientôt** | **bientôt** | **bientôt** |
+| **Imposée**, une armée qu'il n'a pas choisie, comme dans l'examen plus haut | 63,2 % | bientôt | bientôt | bientôt |
+| **Méta**, la meilleure armée de l'HDV, prise avant de voir le village, comme en classé | bientôt | bientôt | bientôt | bientôt |
+| **Choisie**, une armée prise pour ce village précis, comme en guerre de clans | bientôt | bientôt | bientôt | bientôt |
 
 </div>
 
