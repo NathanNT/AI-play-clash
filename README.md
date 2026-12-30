@@ -7,7 +7,7 @@
 
 <p align="center"><a href="README.fr.md">Français</a> · <a href="docs/results.md">All the results</a> · <a href="paper/">The paper</a> · <a href="DISCLAIMER.md">Disclaimer</a></p>
 
-<h2 align="center">80 % of its attacks destroy the whole village, at equal level</h2>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/headline-dark.svg"><img src="docs/images/headline-light.svg" width="620" alt="80 % of its attacks destroy the whole village, at equal level"></picture></p>
 
 <p align="center"><sub>512 simulated attacks, one attempt each, hidden traps, villages it never learned from. An army that players really use, against a village of the same Town Hall. 93 % take at least two stars. This is the easiest level of our examination, and our scripts do as well there.</sub></p>
 
@@ -30,6 +30,19 @@
 <!-- PLACE note 900 000 -->
 
 The network leads by 4.6 points, give or take 2.1, and most clearly in ranked play. [Every score, with its margin](docs/results.md).
+
+### The final player, the same examination after rehearsing
+
+**Before it attacks, the final player rehearses.** It guesses what the village hides, tries several plans in the simulator, some from the network and some from the scripts, and keeps the one that wins most often. Then it attacks once, for real, like everyone else.
+
+| What it faces | The network alone | 8 tries | 32 tries | 128 tries |
+|---|---:|---:|---:|---:|
+| **Ordinary** | 80 % | soon | soon | soon |
+| **Varied** | 79 % | soon | soon | soon |
+| **Unfamiliar** | 71 % | soon | soon | soon |
+| **Hard** | 24 % | soon | soon | soon |
+| **Ranked** | 28 % | soon | soon | soon |
+| **All** | **63.2 %** | **soon** | **soon** | **soon** |
 
 ### Why beating the scripts means something
 
@@ -65,8 +78,6 @@ There, the 1,000 best take three stars in about 61 % of the attacks counted by p
 2. **Learn from the best players.** We read their attacks from recorded videos, replay them in the simulator, then look for something better. In progress on a first attack, not proven reliable yet.
 3. **Learn from one generation to the next.** Helped by the simulator, a model finds attacks it could not play alone. The next model learns them until they come naturally, then goes further. To do.
 4. **Choose the army for each village.** To do.
-
-<!-- PLACE concours -->
 
 ## Good to know
 

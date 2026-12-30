@@ -7,7 +7,7 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="docs/results.fr.md">Tous les résultats</a> · <a href="paper/README.fr.md">Le papier</a> · <a href="DISCLAIMER.fr.md">Avertissement</a></p>
 
-<h2 align="center">80 % de ses attaques détruisent tout le village, à niveau égal</h2>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/headline.fr-dark.svg"><img src="docs/images/headline.fr-light.svg" width="620" alt="80 % de ses attaques détruisent tout le village, à niveau égal"></picture></p>
 
 <p align="center"><sub>512 attaques simulées, un seul essai chacune, pièges cachés, villages jamais appris. Une armée que les joueurs utilisent vraiment, contre un village du même HDV. 93 % font au moins deux étoiles. C'est le niveau le plus facile de notre examen, et nos scripts y font aussi bien.</sub></p>
 
@@ -30,6 +30,19 @@
 <!-- PLACE note 900 000 -->
 
 Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les notes et leurs marges](docs/results.fr.md).
+
+### Le joueur final, le même examen après s'être exercé
+
+**Avant d'attaquer, le joueur final s'exerce.** Il imagine ce que le village cache, essaie plusieurs plans dans le simulateur, certains du réseau et d'autres des scripts, et garde celui qui gagne le plus souvent. Puis il attaque une seule fois, pour de vrai, comme tout le monde.
+
+| Ce qu'il affronte | Le réseau seul | 8 essais | 32 essais | 128 essais |
+|---|---:|---:|---:|---:|
+| **Ordinaire** | 80 % | bientôt | bientôt | bientôt |
+| **Varié** | 79 % | bientôt | bientôt | bientôt |
+| **Inconnu** | 71 % | bientôt | bientôt | bientôt |
+| **Difficile** | 24 % | bientôt | bientôt | bientôt |
+| **Classé** | 28 % | bientôt | bientôt | bientôt |
+| **Tout** | **63,2 %** | **bientôt** | **bientôt** | **bientôt** |
 
 ### Pourquoi battre les scripts veut dire quelque chose
 
@@ -65,8 +78,6 @@ Les 1 000 meilleurs y font trois étoiles dans environ 61 % des attaques compté
 2. **Apprendre des meilleurs joueurs.** On lit leurs attaques dans des vidéos enregistrées, on les rejoue dans le simulateur, puis on cherche mieux. En cours sur une première attaque, pas encore prouvé fiable.
 3. **Apprendre d'une génération à l'autre.** Aidé du simulateur, un modèle trouve des attaques qu'il ne savait pas jouer seul. Le suivant les apprend jusqu'à les faire naturellement, puis va plus loin. À faire.
 4. **Choisir l'armée selon le village.** À faire.
-
-<!-- PLACE concours -->
 
 ## À savoir
 
