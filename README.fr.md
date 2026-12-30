@@ -7,29 +7,33 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="docs/results.fr.md">Tous les résultats</a> · <a href="paper/README.fr.md">Le papier</a> · <a href="DISCLAIMER.fr.md">Avertissement</a></p>
 
-## Le résultat
+## Sur une attaque ordinaire
 
-<h3 align="center">À notre examen, 63,2 % de ses attaques détruisent tout le village</h3>
+<h3 align="center">80 % de ses attaques détruisent tout le village</h3>
 
-**Il y bat nos scripts**, des programmes écrits par des agents d'IA, qui jouent chacun un type d'armée. Ceux dont il a appris font 58,6 %. Améliorés depuis, ils font 59,4 %.
+<p align="center">Une armée que les joueurs utilisent vraiment, contre un village du même HDV qu'il n'a jamais appris.<br>Un seul essai, pièges cachés. 93 % de ses attaques font au moins deux étoiles.</p>
 
-L'examen compte 2 048 attaques simulées, sur des villages que le réseau n'a jamais appris, avec un seul essai chacune. Tout détruire, c'est ce que le jeu appelle trois étoiles.
+C'est le niveau le plus facile de notre examen, et nos scripts y font aussi bien. L'écart se voit quand ça devient plus dur.
+
+## Sur l'examen entier
+
+**Il gagne 63,2 % des 2 048 attaques, et plus d'une sur quatre est très dure.** Une attaque est gagnée quand plus rien ne tient debout, ce que le jeu appelle trois étoiles.
+
+| Ce qu'il affronte | Attaques | Le réseau | Les scripts |
+|---|---:|---:|---:|
+| **Ordinaire**, une armée et un village du même niveau | 512 | 80 % | 80 % |
+| **Varié**, une armée ou un château modifié | 673 | 79 % | 74 % |
+| **Inconnu**, une armée inventée par un programme | 295 | 71 % | 63 % |
+| **Difficile**, un village un HDV au-dessus | 328 | 24 % | 20 % |
+| **Classé**, la ligue Légende, défenses renforcées et héros affaiblis | 240 | 28 % | 17 % |
+| **Tout** | **2 048** | **63,2 %** | **58,6 %** |
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars.fr-dark.svg"><img src="docs/images/bars.fr-light.svg" width="380" alt="Le réseau après 750 000 combats, 63,2 % de trois étoiles. Les scripts dont il a appris, 58,6 %."></picture></p>
 <p align="center"><sub>L'entraînement n'a pas tout fait. Le 29 décembre, nous avons ajouté une petite pièce qui montre au réseau où ses héros sont tombés.</sub></p>
 
 <!-- PLACE note 900 000 -->
 
-| Niveau | Le réseau | Les scripts |
-|---|---:|---:|
-| Standard, une attaque ordinaire | 80 % | 80 % |
-| Varié, une armée ou un château modifié | 79 % | 74 % |
-| Inconnu, une armée inventée par un programme | 71 % | 63 % |
-| Difficile, un village un HDV au-dessus | 24 % | 20 % |
-| Légende, les règles de la ligue Légende | 28 % | 17 % |
-| **Tout** | **63,2 %** | **58,6 %** |
-
-L'avance d'ensemble est de 4,6 points, à 2,1 près. Elle est nette en ligue Légende, probable avec des armées modifiées ou inventées, et nulle sur les attaques ordinaires. [Toutes les notes et leurs marges](docs/results.fr.md).
+Les scripts sont des programmes écrits par des agents d'IA, un par type d'armée, et le réseau a appris d'eux. Améliorés depuis, ils font 59,4 %. Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les notes et leurs marges](docs/results.fr.md).
 
 ## Comment il apprend
 
@@ -51,16 +55,16 @@ Nos essais le suggèrent, mais chacun n'a été fait qu'une fois.
 
 Les 1 000 meilleurs y font trois étoiles dans environ 61 % des attaques comptées par des statistiques publiques de joueurs, relevées en ligne fin décembre 2026. Au niveau Légende de notre examen, qui mélange les Légendes I, II et III, le réseau seul en fait 28 %, et bien moins en Légende I. Ces chiffres se comparent mal. Les villages, les HDV et les armées diffèrent, et les nôtres viennent d'un simulateur.
 
-1. **S'exercer d'abord au simulateur.** En cours.
-2. **Choisir l'armée selon le village.** À faire.
-3. **Des outils précis qui trouvent la case exacte.** À faire.
-4. **Un meilleur professeur, un joueur qui répète.** À faire. Un petit essai n'a rien donné.
+1. **S'exercer au simulateur avant d'attaquer.** En cours.
+2. **Apprendre des meilleurs joueurs.** On lit leurs attaques dans des vidéos enregistrées, on les rejoue dans le simulateur, puis on cherche mieux. En cours sur une première attaque, pas encore prouvé fiable.
+3. **Apprendre d'une génération à l'autre.** Aidé du simulateur, un modèle trouve des attaques qu'il ne savait pas jouer seul. Le suivant les apprend jusqu'à les faire naturellement, puis va plus loin. À faire.
+4. **Choisir l'armée selon le village.** À faire.
 
 <!-- PLACE concours -->
 
 ## À savoir
 
-- **Tout est simulé.** Nous n'avons comparé aucun combat à un vrai.
+- **Tout est simulé.** Nous commençons à peine à comparer nos combats à de vrais.
 - **Personne à l'extérieur ne peut vérifier ces notes.** Notre examen, le réseau et son code d'apprentissage restent privés.
 - **L'entraînement continue, sans gain prouvé ailleurs.** Sur d'autres villages, nos bilans n'en ont établi aucun depuis 300 000 combats.
 - **Il ne bat pas nos scripts partout.** À notre dernier test sur des attaques plus ordinaires, avant la correction, ils étaient un peu devant, dans la marge d'erreur.

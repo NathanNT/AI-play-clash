@@ -7,29 +7,33 @@
 
 <p align="center"><a href="README.fr.md">Français</a> · <a href="docs/results.md">All the results</a> · <a href="paper/">The paper</a> · <a href="DISCLAIMER.md">Disclaimer</a></p>
 
-## The result
+## On an ordinary attack
 
-<h3 align="center">On our examination, 63.2 % of its attacks destroy the whole village</h3>
+<h3 align="center">80 % of its attacks destroy the whole village</h3>
 
-**It beats our scripts there**, programs written by AI agents that each play one kind of army. Those it learned from reach 58.6 %. Improved since, they reach 59.4 %.
+<p align="center">An army that players really use, against a village of the same Town Hall that it never learned from.<br>One attempt, hidden traps. 93 % of its attacks take at least two stars.</p>
 
-The examination is 2,048 simulated attacks, on villages the network never learned from, with one attempt each. Destroying everything is what the game calls three stars.
+That is the easiest level of our examination, and our scripts do as well there. The gap shows when it gets harder.
+
+## On the whole examination
+
+**It wins 63.2 % of 2,048 attacks, and more than one in four is very hard.** An attack is won when nothing is left standing, which the game calls three stars.
+
+| What it faces | Attacks | The network | The scripts |
+|---|---:|---:|---:|
+| **Ordinary**, an army and a village of the same level | 512 | 80 % | 80 % |
+| **Varied**, a changed army or castle | 673 | 79 % | 74 % |
+| **Unfamiliar**, an army made up by a program | 295 | 71 % | 63 % |
+| **Hard**, a village one Town Hall above | 328 | 24 % | 20 % |
+| **Ranked**, the Legend League, with stronger defences and weaker heroes | 240 | 28 % | 17 % |
+| **All** | **2,048** | **63.2 %** | **58.6 %** |
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars-dark.svg"><img src="docs/images/bars-light.svg" width="380" alt="The network after 750,000 battles, 63.2 % of three stars. The scripts it learned from, 58.6 %."></picture></p>
 <p align="center"><sub>Training did not do it alone. On 29 December, we added a small part that shows the network where its heroes fell.</sub></p>
 
 <!-- PLACE note 900 000 -->
 
-| Level | The network | The scripts |
-|---|---:|---:|
-| Standard, an ordinary attack | 80 % | 80 % |
-| Varied, a changed army or castle | 79 % | 74 % |
-| Unfamiliar, an army made up by a program | 71 % | 63 % |
-| Hard, a village one Town Hall above | 24 % | 20 % |
-| Legend, the rules of the Legend League | 28 % | 17 % |
-| **All** | **63.2 %** | **58.6 %** |
-
-The overall lead is 4.6 points, give or take 2.1. It is clear in the Legend League, likely with changed or made-up armies, and there is none on ordinary attacks. [Every score, with its margin](docs/results.md).
+The scripts are programs written by AI agents, one for each kind of army, and the network learned from them. Improved since, they reach 59.4 %. The network leads by 4.6 points, give or take 2.1, and most clearly in ranked play. [Every score, with its margin](docs/results.md).
 
 ## How it learns
 
@@ -51,16 +55,16 @@ This is what our trials suggest, though each was run only once.
 
 There, the 1,000 best take three stars in about 61 % of the attacks counted by public player statistics, read online in late December 2026. At the Legend level of our examination, which mixes Legend I, II and III, the network alone reaches 28 %, and much less in Legend I. These figures do not compare directly. The villages, Town Halls and armies differ, and ours come from a simulator.
 
-1. **Rehearse in the simulator first.** In progress.
-2. **Choose the army for each village.** To do.
-3. **Precise tools that find the exact tile.** To do.
-4. **A better teacher, a player that rehearses.** To do. A small attempt brought nothing.
+1. **Rehearse in the simulator before attacking.** In progress.
+2. **Learn from the best players.** We read their attacks from recorded videos, replay them in the simulator, then look for something better. In progress on a first attack, not proven reliable yet.
+3. **Learn from one generation to the next.** Helped by the simulator, a model finds attacks it could not play alone. The next model learns them until they come naturally, then goes further. To do.
+4. **Choose the army for each village.** To do.
 
 <!-- PLACE concours -->
 
 ## Good to know
 
-- **Everything is simulated.** We have compared no battle with a real one.
+- **Everything is simulated.** We are only starting to compare our battles with real ones.
 - **Nobody outside can check these scores.** Our examination, the network and its training code stay private.
 - **Training goes on, without a proven gain elsewhere.** On other villages, our reviews have established none since 300,000 battles.
 - **It does not beat our scripts everywhere.** At our last test on more ordinary attacks, before the correction, they were slightly ahead, within the margin of error.
