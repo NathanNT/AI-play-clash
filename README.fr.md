@@ -30,7 +30,7 @@
 
 <p align="center"><sub>Dernière colonne, jusqu'à 32 essais dans le simulateur avant la seule attaque qui compte. Les scripts y aident.</sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars.fr-dark.svg"><img src="docs/images/bars.fr-light.svg" width="380" alt="Le modèle après 750 000 combats, 63,2 % de trois étoiles. Les scripts dont il a appris, 58,6 %."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars.fr-dark.svg"><img src="docs/images/bars.fr-light.svg" width="380" alt="Le modèle avec 32 simulations, 72,1 % de trois étoiles. Le modèle après 750 000 combats, 63,2 % de trois étoiles. Les scripts dont il a appris, 58,6 %."></picture></p>
 <p align="center"><sub>L'entraînement n'a pas tout fait. Le 29 décembre, nous avons ajouté une petite pièce qui montre au modèle où ses héros sont tombés.</sub></p>
 
 Le modèle a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les notes et leurs marges](docs/results.fr.md).

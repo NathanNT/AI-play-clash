@@ -1,8 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="128" viewBox="0 0 380 128" role="img" aria-label="Le modèle après 750 000 combats 63,2 %, Les scripts dont il a appris 58,6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-<text x="0" y="19" font-size="15" font-weight="700" fill="#f0f6fc">Le modèle après 750 000 combats</text>
-<path d="M0 29h286.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-286.0z" fill="#338ced"/>
-<text x="300.0" y="47" font-size="19" font-weight="700" fill="#f0f6fc">63,2 %</text>
-<text x="0" y="81" font-size="15" font-weight="400" fill="#f0f6fc">Les scripts dont il a appris</text>
-<path d="M0 91h264.9a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-264.9z" fill="#e76624"/>
-<text x="278.9" y="109" font-size="19" font-weight="600" fill="#f0f6fc">58,6 %</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" role="img" aria-label="Le modèle + 32 simulations 72,1 %, Le modèle après 750 000 combats 63,2 %, Les scripts dont il a appris 58,6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="0" y="19" font-size="15" font-weight="700" fill="#f0f6fc">Le modèle + 32 simulations</text>
+<path d="M0 29h296.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-296.0z" fill="#7fbcff"/>
+<text x="310.0" y="47" font-size="19" font-weight="700" fill="#f0f6fc">72,1 %</text>
+<text x="0" y="81" font-size="15" font-weight="400" fill="#f0f6fc">Le modèle après 750 000 combats</text>
+<path d="M0 91h259.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-259.0z" fill="#338ced"/>
+<text x="273.0" y="109" font-size="19" font-weight="600" fill="#f0f6fc">63,2 %</text>
+<text x="0" y="143" font-size="15" font-weight="400" fill="#f0f6fc">Les scripts dont il a appris</text>
+<path d="M0 153h239.8a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-239.8z" fill="#e76624"/>
+<text x="253.8" y="171" font-size="19" font-weight="600" fill="#f0f6fc">58,6 %</text>
 </svg>

@@ -30,7 +30,7 @@
 
 <p align="center"><sub>Last column, up to 32 tries in the simulator before the one attack that counts. The scripts help there.</sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars-dark.svg"><img src="docs/images/bars-light.svg" width="380" alt="The model after 750,000 battles, 63.2 % of three stars. The scripts it learned from, 58.6 %."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars-dark.svg"><img src="docs/images/bars-light.svg" width="380" alt="The model with 32 simulations, 72.1 % of three stars. The model after 750,000 battles, 63.2 % of three stars. The scripts it learned from, 58.6 %."></picture></p>
 <p align="center"><sub>Training did not do it alone. On 29 December, we added a small part that shows the model where its heroes fell.</sub></p>
 
 The model leads by 4.6 points, give or take 2.1, and most clearly in ranked play. [Every score, with its margin](docs/results.md).
