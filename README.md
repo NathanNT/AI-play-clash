@@ -52,7 +52,7 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 ### Why beating the scripts means something
 
-**The scripts are strong players.** Each one is a program that plays a single kind of army, and only that one. AI agents spent about 500 hours on them in two weeks, writing them, watching them lose, finding out why and trying again.
+**The scripts are strong players.** Each one is a program that plays a single kind of army, and only that one. AI agents spent about 500 hours (cumulative) on them in two weeks, writing them, watching them lose, finding out why and trying again.
 
 - At equal level, they destroy the whole village 80 % of the time, without knowing where the traps are.
 - On the whole examination, they win 58.6 % of the attacks. A simple attack, the same for every army, wins 16 %.

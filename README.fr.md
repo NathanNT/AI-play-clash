@@ -52,7 +52,7 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 ### Pourquoi battre les scripts veut dire quelque chose
 
-**Les scripts sont de bons joueurs.** Chacun est un programme qui joue un seul type d'armée, et rien d'autre. Des agents d'IA y ont passé environ 500 heures en deux semaines, à les écrire, à les regarder perdre, à comprendre pourquoi et à recommencer.
+**Les scripts sont de bons joueurs.** Chacun est un programme qui joue un seul type d'armée, et rien d'autre. Des agents d'IA y ont passé environ 500 heures (cumulées) en deux semaines, à les écrire, à les regarder perdre, à comprendre pourquoi et à recommencer.
 
 - À niveau égal, ils détruisent tout le village dans 80 % des cas, sans savoir où sont les pièges.
 - Sur l'examen entier, ils gagnent 58,6 % des attaques. Une attaque simple, la même pour toutes les armées, en gagne 16 %.
