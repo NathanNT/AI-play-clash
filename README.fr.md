@@ -31,8 +31,6 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars.fr-dark.svg"><img src="docs/images/bars.fr-light.svg" width="380" alt="Le réseau après 750 000 combats, 63,2 % de trois étoiles. Les scripts dont il a appris, 58,6 %."></picture></p>
 <p align="center"><sub>L'entraînement n'a pas tout fait. Le 29 décembre, nous avons ajouté une petite pièce qui montre au réseau où ses héros sont tombés.</sub></p>
 
-<!-- PLACE note 900 000 -->
-
 Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les notes et leurs marges](docs/results.fr.md).
 
 ### Le joueur final, le même examen après s'être exercé
@@ -58,6 +56,7 @@ Le réseau a 4,6 points d'avance, à 2,1 près, surtout en classé. [Toutes les 
 
 - À niveau égal, ils détruisent tout le village dans 80 % des cas, sans savoir où sont les pièges.
 - Sur l'examen entier, ils gagnent 58,6 % des attaques. Une attaque simple, la même pour toutes les armées, en gagne 16 %.
+- Ils ont donné au réseau près de 200 000 attaques d'exemple à apprendre. Un plan n'est gardé que s'il gagne au moins six nouveaux combats sur huit.
 - Le réseau a appris d'eux, puis il les a dépassés, seul avec les 90 armées.
 
 <sub>Les heures additionnent le travail d'environ 95 agents, tests compris. Les scripts ont été améliorés après que le réseau a appris d'eux, et font maintenant 59,4 %.</sub>

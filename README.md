@@ -31,8 +31,6 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/bars-dark.svg"><img src="docs/images/bars-light.svg" width="380" alt="The network after 750,000 battles, 63.2 % of three stars. The scripts it learned from, 58.6 %."></picture></p>
 <p align="center"><sub>Training did not do it alone. On 29 December, we added a small part that shows the network where its heroes fell.</sub></p>
 
-<!-- PLACE note 900 000 -->
-
 The network leads by 4.6 points, give or take 2.1, and most clearly in ranked play. [Every score, with its margin](docs/results.md).
 
 ### The final player, the same examination after rehearsing
@@ -58,6 +56,7 @@ The network leads by 4.6 points, give or take 2.1, and most clearly in ranked pl
 
 - At equal level, they destroy the whole village 80 % of the time, without knowing where the traps are.
 - On the whole examination, they win 58.6 % of the attacks. A simple attack, the same for every army, wins 16 %.
+- They gave the network nearly 200,000 example attacks to learn from. A plan is kept only if it wins at least six new battles out of eight.
 - The network learned from them, then went past them, alone with all 90 armies.
 
 <sub>The hours add up the work of about 95 agents, tests included. The scripts were improved after the network learned from them, and now reach 59.4 %.</sub>

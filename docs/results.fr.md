@@ -38,8 +38,6 @@ La page d'accueil donne l'essentiel. Celle-ci garde tout : chaque niveau avec sa
 
 **Les 3,1 derniers points (1,1 à 5,1) mélangent deux choses :** 150 000 combats de plus, et une correction de sa vue, le 29 décembre. Jusque-là, un héros tombé disparaissait de ce qu'il voit, et il lançait souvent son sort de Réanimation loin de l'endroit. Une petite pièce fixe, ajustée sur des Réanimations lancées par nos scripts, lui montre maintenant où ses héros sont tombés. Le gain n'est net que sur les 617 attaques avec ce sort : 5,5 points (1,5 à 9,6), contre 2,0 (−0,3 à 4,3) sur les autres.
 
-<!-- PLACE note 900 000 -->
-
 Le niveau Standard est une attaque ordinaire. Les autres changent l'armée, en composent une nouvelle, montent d'un HDV, ou suivent les règles de la ligue Légende. Les cinq sont toujours montrés ensemble :
 
 | Niveau | L'attaque | Après la copie | Après 450 488 combats à lui | Après 601 000 | Après 750 496 | Les scripts |
@@ -89,8 +87,6 @@ Ce sont des pistes, pas des résultats : aucune n'a été mesurée à l'examen. 
 
 - **Plus de hasard dans ses gestes.** Le réseau gagne moins souvent quand il tire ses gestes au sort que quand il joue celui qu'il préfère.
 - **Un réseau plus gros.** Des essais courts n'ont rien montré. Nous n'en avons pas fait de long.
-
-<!-- PLACE concours -->
 
 ## Ce qu'il faut garder en tête
 
