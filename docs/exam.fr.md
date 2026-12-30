@@ -186,11 +186,11 @@ Quatorze jusqu'ici, toutes dans cette liste. Les quatre en gras sont dans le tab
 
 | Décembre 2026 | Qui a joué | Les cinq niveaux ensemble |
 |---|---|---:|
-| 25 | notre réseau, après un premier passage sur ses exemples | 48,1 % (45,5–50,8) |
-| 25 | un réseau plus ancien, avec toutes les armées | 36,6 % (33,5–40,0) |
-| 25 | un autre réseau plus ancien, avec toutes les armées | 36,2 % (33,0–39,4) |
-| 25 | un réseau plus petit, qui n'avait appris que huit armées | 25,0 % (22,4–27,9) |
-| 26 | **notre réseau, copie finie** | 53,2 % (50,6–55,8) |
+| 25 | notre modèle, après un premier passage sur ses exemples | 48,1 % (45,5–50,8) |
+| 25 | un modèle plus ancien, avec toutes les armées | 36,6 % (33,5–40,0) |
+| 25 | un autre modèle plus ancien, avec toutes les armées | 36,2 % (33,0–39,4) |
+| 25 | un modèle plus petit, qui n'avait appris que huit armées | 25,0 % (22,4–27,9) |
+| 26 | **notre modèle, copie finie** | 53,2 % (50,6–55,8) |
 | 26 | en reinforcement learning, après 105 452 attaques | 53,3 % (50,6–55,9) |
 | 26 | le meilleur jusque-là à un autre test, plus petit, après 11 264 attaques | 53,6 % (51,0–56,3) |
 | 26 | en reinforcement learning, après 150 504 attaques | 55,6 % (53,2–58,1) |
@@ -199,24 +199,24 @@ Quatorze jusqu'ici, toutes dans cette liste. Les quatre en gras sont dans le tab
 | 28 | **le même entraînement, après 450 488 attaques** | 60,5 % (58,2–62,8) |
 | 28 | **le même entraînement, après 601 000 attaques** | 60,2 % (57,8–62,5) |
 | 29 | **le même entraînement, après 750 496 attaques, avec une correction de sa vue** | 63,2 % (60,9–65,6) |
-| 30 | le joueur final, le même réseau avec répétition, jusqu'à 128 essais | 73,0 % (71,1–75,1) |
+| 30 | le joueur final, le même modèle avec répétition, jusqu'à 128 essais | 73,0 % (71,1–75,1) |
 
 - **Le premier entraînement, à plus grands pas, n'a pas montré de progrès.** Après 150 504 attaques, il était 2,4 points au-dessus de la copie finie (0,3 à 4,6). L'étape suivante ne l'a pas confirmé : aucun écart visible. Sur plusieurs ouvertures, un écart de cette taille peut venir de la chance seule. Cet entraînement s'est arrêté depuis de lui-même, après 375 732 attaques, par une règle fixée avant son départ.
-- **Le second entraînement est 10,1 points au-dessus de la copie finie** (7,9 à 12,3). Il est parti du réseau des 150 504 attaques. Après 301 012, il était 2,8 points au-dessus de la copie finie (0,8 à 4,9). Après 450 488, il était 7,3 points au-dessus d'elle (5,1 à 9,5), et 4,5 au-dessus de lui-même à 301 012 (2,5 à 6,5). Après 601 000, aucun écart ne se voyait avec lui-même à 450 488 (−0,3 point, −2,4 à 1,7). Après 750 496, avec la correction, il est 3,1 points au-dessus de lui-même à 601 000 (1,1 à 5,1).
-- **La correction est entrée le 29 décembre, après 675 752 attaques.** Jusque-là, un héros tombé disparaissait de ce que voit le réseau, et il lançait souvent son sort de Réanimation loin de l'endroit. Une petite pièce, ajustée sur des Réanimations lancées par nos scripts et fixe depuis, lui montre maintenant où ses héros sont tombés. Elle ne change que l'endroit où tombe ce sort. Elle a d'abord été testée, sur d'autres villages. Aucune règle écrite d'avance ne la prévoyait : nous l'avons décidée le 28 décembre, en connaissant la note à 450 488, avant qu'un réseau corrigé soit noté.
-- **Le dernier gain mélange cette correction et ce que le réseau a appris.** Sur les 617 attaques avec un sort de Réanimation : 5,5 points (1,5 à 9,6). Sur les 1 431 autres, où elle ne peut pas agir directement : 2,0 (−0,3 à 4,3), ce qui n'est pas établi. Comme le réseau s'entraîne maintenant avec elle, un petit effet indirect y reste possible.
+- **Le second entraînement est 10,1 points au-dessus de la copie finie** (7,9 à 12,3). Il est parti du modèle des 150 504 attaques. Après 301 012, il était 2,8 points au-dessus de la copie finie (0,8 à 4,9). Après 450 488, il était 7,3 points au-dessus d'elle (5,1 à 9,5), et 4,5 au-dessus de lui-même à 301 012 (2,5 à 6,5). Après 601 000, aucun écart ne se voyait avec lui-même à 450 488 (−0,3 point, −2,4 à 1,7). Après 750 496, avec la correction, il est 3,1 points au-dessus de lui-même à 601 000 (1,1 à 5,1).
+- **La correction est entrée le 29 décembre, après 675 752 attaques.** Jusque-là, un héros tombé disparaissait de ce que voit le modèle, et il lançait souvent son sort de Réanimation loin de l'endroit. Une petite pièce, ajustée sur des Réanimations lancées par nos scripts et fixe depuis, lui montre maintenant où ses héros sont tombés. Elle ne change que l'endroit où tombe ce sort. Elle a d'abord été testée, sur d'autres villages. Aucune règle écrite d'avance ne la prévoyait : nous l'avons décidée le 28 décembre, en connaissant la note à 450 488, avant qu'un modèle corrigé soit noté.
+- **Le dernier gain mélange cette correction et ce que le modèle a appris.** Sur les 617 attaques avec un sort de Réanimation : 5,5 points (1,5 à 9,6). Sur les 1 431 autres, où elle ne peut pas agir directement : 2,0 (−0,3 à 4,3), ce qui n'est pas établi. Comme le modèle s'entraîne maintenant avec elle, un petit effet indirect y reste possible.
 - **Nos bilans, sur d'autres villages, n'ont établi aucun gain depuis 301 012 attaques** : 1,4 point (± 1,4), puis 0,3 (± 1,3), puis −0,5 (± 1,2) depuis la correction.
 - **Le niveau Difficile bouge beaucoup** : 26 % (21–30) après 450 488 attaques, 19 % (15–24) après 601 000, 24 % (19–28) après 750 496.
 - **Cet entraînement s'est arrêté quatre fois de lui-même**, la dernière après 750 496 attaques : il envisageait en moyenne moins de trois endroits où entrer. Nous avions décidé, avant le premier arrêt, de le relancer.
-- **À cet examen, son avance sur nos scripts dépasse maintenant la marge d'erreur** : 4,6 points sur ceux dont il a appris (2,5 à 6,7), et 3,9 sur les scripts améliorés (1,8 à 6,0). Aux deux lectures d'avant, elle était dedans. Elle est la plus nette en ligue Légende, 28 % (23–34) contre 17 % et 20 %. Le réseau est aussi devant au niveau Varié, 79 % (76–82) contre 74 % et 75 %, mais c'est moins sûr.
-- **À notre dernier test habituel, les scripts étaient devant, dans la marge d'erreur** : 86,6 % contre 85,1 % pour le réseau des 602 024 attaques, sur 5 320 attaques plus ordinaires dans d'autres villages, avec les 90 armées (1,5 point, −0,1 à 3,0). À 450 488, l'écart était de 2,7 points (1,2 à 4,3). La plus grande part de l'écart venait de l'HDV 19. Ce test n'a pas été rejoué depuis la correction. Les scripts ont été mis au point en partie sur ces villages.
+- **À cet examen, son avance sur nos scripts dépasse maintenant la marge d'erreur** : 4,6 points sur ceux dont il a appris (2,5 à 6,7), et 3,9 sur les scripts améliorés (1,8 à 6,0). Aux deux lectures d'avant, elle était dedans. Elle est la plus nette en ligue Légende, 28 % (23–34) contre 17 % et 20 %. Le modèle est aussi devant au niveau Varié, 79 % (76–82) contre 74 % et 75 %, mais c'est moins sûr.
+- **À notre dernier test habituel, les scripts étaient devant, dans la marge d'erreur** : 86,6 % contre 85,1 % pour le modèle des 602 024 attaques, sur 5 320 attaques plus ordinaires dans d'autres villages, avec les 90 armées (1,5 point, −0,1 à 3,0). À 450 488, l'écart était de 2,7 points (1,2 à 4,3). La plus grande part de l'écart venait de l'HDV 19. Ce test n'a pas été rejoué depuis la correction. Les scripts ont été mis au point en partie sur ces villages.
 - **Le second entraînement a aussi gagné un test direct**, le 27 décembre au soir, vers 353 000 attaques chacun. Sur huit nouveaux tirages de 2 476 attaques, dans d'autres villages, il fait trois étoiles dans 83,9 % d'entre elles, contre 77,4 % pour le premier entraînement et 80,2 % pour la copie finie. Il devance le premier entraînement dans chacun des huit tirages, de 6,5 points en tout (± 1,3), et la copie de 3,7 (± 1,2). L'entraînement continue à partir de lui.
-- **Ce que ce test ne dit pas.** Il départage deux réseaux, pas deux réglages : chacun n'a été entraîné qu'une fois, et le premier était dans un creux. Il n'a ni village au-dessus du niveau de l'armée, ni attaque de ligue Légende : ses notes ne se comparent pas à celles du tableau.
+- **Ce que ce test ne dit pas.** Il départage deux modèles, pas deux réglages : chacun n'a été entraîné qu'une fois, et le premier était dans un creux. Il n'a ni village au-dessus du niveau de l'armée, ni attaque de ligue Légende : ses notes ne se comparent pas à celles du tableau.
 - **La règle de ce test était écrite avant le départ du second entraînement.** Le 27 décembre, quand les notes du tableau étaient déjà connues, nous avons changé deux fois ce qui suivrait une égalité, chaque fois en faveur du second entraînement. Le second changement est venu pendant que le test se jouait, avant toute lecture. Comme il n'y a pas eu d'égalité, ces changements n'ont joué aucun rôle.
 - Un troisième entraînement a moins bien marché au même test direct, et nous l'avons arrêté le 28 décembre : [le papier](../paper/README.fr.md) donne son résultat. Nous en avons arrêté un quatrième le même jour, après 501 672 attaques et avant son test direct : on ne sait pas s'il aide.
-- Les deux réseaux plus anciens avaient déjà appris la moitié de ces villages. Les autres n'en avaient appris aucun.
+- Les deux modèles plus anciens avaient déjà appris la moitié de ces villages. Les autres n'en avaient appris aucun.
 - Nos scripts et une attaque très simple l'ont joué aussi, plusieurs fois, en partie pour vérifier que la même attaque donne le même combat.
-- **Les scripts améliorés l'ont joué une fois**, le 27 décembre : 59,4 % (57,1–61,9) en tout, et 20 % (15–24) en ligue Légende, où aucun écart avec les anciens ne se voit (2,5 points, −0,4 à 5,4). Ce tableau garde les anciens, ceux qui ont joué les exemples de notre réseau.
+- **Les scripts améliorés l'ont joué une fois**, le 27 décembre : 59,4 % (57,1–61,9) en tout, et 20 % (15–24) en ligue Légende, où aucun écart avec les anciens ne se voit (2,5 points, −0,4 à 5,4). Ce tableau garde les anciens, ceux qui ont joué les exemples de notre modèle.
 
 ## Comparer deux notes
 

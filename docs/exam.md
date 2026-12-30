@@ -186,11 +186,11 @@ Fourteen so far, all listed here. The four in bold are in the table of [the resu
 
 | December 2026 | Who played | All five levels |
 |---|---|---:|
-| 25 | our network, after a first pass over its examples | 48.1 % (45.5–50.8) |
-| 25 | an older network, on every army | 36.6 % (33.5–40.0) |
-| 25 | another older network, on every army | 36.2 % (33.0–39.4) |
-| 25 | a smaller network, which had learned eight armies only | 25.0 % (22.4–27.9) |
-| 26 | **our network, copying finished** | 53.2 % (50.6–55.8) |
+| 25 | our model, after a first pass over its examples | 48.1 % (45.5–50.8) |
+| 25 | an older model, on every army | 36.6 % (33.5–40.0) |
+| 25 | another older model, on every army | 36.2 % (33.0–39.4) |
+| 25 | a smaller model, which had learned eight armies only | 25.0 % (22.4–27.9) |
+| 26 | **our model, copying finished** | 53.2 % (50.6–55.8) |
 | 26 | in reinforcement learning, after 105,452 attacks | 53.3 % (50.6–55.9) |
 | 26 | the best one until then on another, smaller test, after 11,264 attacks | 53.6 % (51.0–56.3) |
 | 26 | in reinforcement learning, after 150,504 attacks | 55.6 % (53.2–58.1) |
@@ -199,24 +199,24 @@ Fourteen so far, all listed here. The four in bold are in the table of [the resu
 | 28 | **the same training, after 450,488 attacks** | 60.5 % (58.2–62.8) |
 | 28 | **the same training, after 601,000 attacks** | 60.2 % (57.8–62.5) |
 | 29 | **the same training, after 750,496 attacks, with a correction of its sight** | 63.2 % (60.9–65.6) |
-| 30 | the final player, the same network with rehearsal, up to 128 tries | 73.0 % (71.1–75.1) |
+| 30 | the final player, the same model with rehearsal, up to 128 tries | 73.0 % (71.1–75.1) |
 
 - **The first training, with larger steps, has not shown a gain.** After 150,504 attacks, it stood 2.4 points above the finished copy (0.3 to 4.6). The next stage did not confirm it: no visible gap. Among several openings, one gap of this size can come from luck alone. This training has since stopped by itself, after 375,732 attacks, by a rule set before it started.
-- **The second training stands 10.1 points above the finished copy** (7.9 to 12.3). It left from the network of 150,504 attacks. After 301,012, it stood 2.8 points above the finished copy (0.8 to 4.9). After 450,488, it stood 7.3 points above it (5.1 to 9.5), and 4.5 above itself at 301,012 (2.5 to 6.5). After 601,000, no gap showed with itself at 450,488 (−0.3 point, −2.4 to 1.7). After 750,496, with the correction, it stands 3.1 points above itself at 601,000 (1.1 to 5.1).
-- **The correction entered on 29 December, after 675,752 attacks.** Until then, a fallen hero vanished from what the network sees, and it often cast its Revive spell far from the place. A small part, fitted on Revive spells cast by our scripts and fixed since, now shows it where its heroes fell. It only changes where this spell lands. It was tested first, on other villages. No rule written in advance planned it: we decided on it on 28 December, knowing the score at 450,488, before any corrected network was graded.
-- **The last gain mixes this correction and what the network learned.** On the 617 attacks with a Revive spell: 5.5 points (1.5 to 9.6). On the 1,431 others, where it cannot act directly: 2.0 (−0.3 to 4.3), which is not established. As the network now trains with it, a small indirect effect remains possible there.
+- **The second training stands 10.1 points above the finished copy** (7.9 to 12.3). It left from the model of 150,504 attacks. After 301,012, it stood 2.8 points above the finished copy (0.8 to 4.9). After 450,488, it stood 7.3 points above it (5.1 to 9.5), and 4.5 above itself at 301,012 (2.5 to 6.5). After 601,000, no gap showed with itself at 450,488 (−0.3 point, −2.4 to 1.7). After 750,496, with the correction, it stands 3.1 points above itself at 601,000 (1.1 to 5.1).
+- **The correction entered on 29 December, after 675,752 attacks.** Until then, a fallen hero vanished from what the model sees, and it often cast its Revive spell far from the place. A small part, fitted on Revive spells cast by our scripts and fixed since, now shows it where its heroes fell. It only changes where this spell lands. It was tested first, on other villages. No rule written in advance planned it: we decided on it on 28 December, knowing the score at 450,488, before any corrected model was graded.
+- **The last gain mixes this correction and what the model learned.** On the 617 attacks with a Revive spell: 5.5 points (1.5 to 9.6). On the 1,431 others, where it cannot act directly: 2.0 (−0.3 to 4.3), which is not established. As the model now trains with it, a small indirect effect remains possible there.
 - **Our reviews, on other villages, have established no gain since 301,012 attacks**: 1.4 points (± 1.4), then 0.3 (± 1.3), then −0.5 (± 1.2) since the correction.
 - **The Hard level moves a lot**: 26 % (21–30) after 450,488 attacks, 19 % (15–24) after 601,000, 24 % (19–28) after 750,496.
 - **This training stopped four times by itself**, the last time after 750,496 attacks: it was considering fewer than three places to enter on average. We had decided before the first stop to start it again.
-- **On this examination, its lead over our scripts is now beyond the margin of error**: 4.6 points over those it learned from (2.5 to 6.7), and 3.9 over the improved ones (1.8 to 6.0). At the two readings before, the lead was within it. It is clearest in the Legend League, 28 % (23–34) against 17 % and 20 %. The network is also ahead at the Varied level, 79 % (76–82) against 74 % and 75 %, less certainly.
-- **On our last regular test, the scripts were ahead, within the margin of error**: 86.6 % against 85.1 % for the network of 602,024 attacks, over 5,320 more ordinary attacks on other villages, with the 90 armies (1.5 points, −0.1 to 3.0). At 450,488, the gap was 2.7 points (1.2 to 4.3). Most of the gap came from Town Hall 19. This test has not been played since the correction. The scripts were partly developed on these villages.
+- **On this examination, its lead over our scripts is now beyond the margin of error**: 4.6 points over those it learned from (2.5 to 6.7), and 3.9 over the improved ones (1.8 to 6.0). At the two readings before, the lead was within it. It is clearest in the Legend League, 28 % (23–34) against 17 % and 20 %. The model is also ahead at the Varied level, 79 % (76–82) against 74 % and 75 %, less certainly.
+- **On our last regular test, the scripts were ahead, within the margin of error**: 86.6 % against 85.1 % for the model of 602,024 attacks, over 5,320 more ordinary attacks on other villages, with the 90 armies (1.5 points, −0.1 to 3.0). At 450,488, the gap was 2.7 points (1.2 to 4.3). Most of the gap came from Town Hall 19. This test has not been played since the correction. The scripts were partly developed on these villages.
 - **The second training also won a direct test**, on the evening of 27 December, at about 353,000 attacks each. On eight new draws of 2,476 attacks, on other villages, it takes three stars in 83.9 % of them, against 77.4 % for the first training and 80.2 % for the finished copy. It leads the first one in all eight draws, by 6.5 points overall (± 1.3), and the copy by 3.7 (± 1.2). Training goes on from it.
-- **What this test does not say.** It separates two networks, not two settings: each was trained once, and the first one was at a low point. It has no village above the army's level and no Legend League attack, so its scores do not compare with the table.
+- **What this test does not say.** It separates two models, not two settings: each was trained once, and the first one was at a low point. It has no village above the army's level and no Legend League attack, so its scores do not compare with the table.
 - **The rule of this test was written before the second training began.** On 27 December, when the scores of the table were already known, we changed twice what would follow a tie, each time in favour of the second training. The second change came while the test was under way, before any result was read. As there was no tie, these changes played no part.
 - A third training did less well in the same direct test, and we stopped it on 28 December: [the paper](../paper/) gives its result. We stopped a fourth the same day, after 501,672 attacks and before its direct test: we do not know whether it helps.
-- The two older networks had already learned half of these villages. The others had learned none.
+- The two older models had already learned half of these villages. The others had learned none.
 - Our scripts and a very simple attack played it too, several times, also to check that the same attack gives the same battle.
-- **The improved scripts played it once**, on 27 December: 59.4 % (57.1–61.9) in all, and 20 % (15–24) in the Legend League, where no gap with the old ones shows (2.5 points, −0.4 to 5.4). That table keeps the old ones, which played the examples of our network.
+- **The improved scripts played it once**, on 27 December: 59.4 % (57.1–61.9) in all, and 20 % (15–24) in the Legend League, where no gap with the old ones shows (2.5 points, −0.4 to 5.4). That table keeps the old ones, which played the examples of our model.
 
 ## Compare two scores
 

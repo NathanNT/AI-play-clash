@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" role="img" aria-label="Une attaque simple pour toutes les armées : 16,0 % ; Notre meilleur ancien réseau : 36,6 % ; Ce réseau, après la copie : 53,2 % ; Après 450 488 combats à lui : 60,5 % ; Après 601 000 combats à lui : 60,2 % ; Après 750 496, avec une correction : 63,2 % ; Les scripts dont il a appris : 58,6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" role="img" aria-label="Une attaque simple pour toutes les armées : 16,0 % ; Notre meilleur ancien modèle : 36,6 % ; Ce modèle, après la copie : 53,2 % ; Après 450 488 combats à lui : 60,5 % ; Après 601 000 combats à lui : 60,2 % ; Après 750 496, avec une correction : 63,2 % ; Les scripts dont il a appris : 58,6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <text x="306" y="25" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Une attaque simple pour toutes les armées</text>
 <path d="M318 8h87.1a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-87.1z" fill="#59626d"/>
 <text x="419.1" y="26" font-size="18" font-weight="600" fill="#f0f6fc">16,0 %</text>
-<text x="306" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Notre meilleur ancien réseau</text>
+<text x="306" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Notre meilleur ancien modèle</text>
 <path d="M318 46h204.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-204.5z" fill="#59626d"/>
 <text x="536.5" y="64" font-size="18" font-weight="600" fill="#f0f6fc">36,6 %</text>
-<text x="306" y="101" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Ce réseau, après la copie</text>
+<text x="306" y="101" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Ce modèle, après la copie</text>
 <path d="M318 84h299.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-299.0z" fill="#338ced"/>
 <text x="631.0" y="102" font-size="18" font-weight="600" fill="#f0f6fc">53,2 %</text>
 <text x="306" y="139" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Après 450 488 combats à lui</text>

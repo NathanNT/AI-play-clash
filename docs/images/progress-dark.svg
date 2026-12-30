@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" role="img" aria-label="One simple attack for every army : 16.0 % ; Our best older network : 36.6 % ; This network, after copying : 53.2 % ; After 450,488 battles of its own : 60.5 % ; After 601,000 battles of its own : 60.2 % ; After 750,496, with a correction : 63.2 % ; The scripts it learned from : 58.6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" role="img" aria-label="One simple attack for every army : 16.0 % ; Our best older model : 36.6 % ; This model, after copying : 53.2 % ; After 450,488 battles of its own : 60.5 % ; After 601,000 battles of its own : 60.2 % ; After 750,496, with a correction : 63.2 % ; The scripts it learned from : 58.6 %" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <text x="306" y="25" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">One simple attack for every army</text>
 <path d="M318 8h87.1a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-87.1z" fill="#59626d"/>
 <text x="419.1" y="26" font-size="18" font-weight="600" fill="#f0f6fc">16.0 %</text>
-<text x="306" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Our best older network</text>
+<text x="306" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">Our best older model</text>
 <path d="M318 46h204.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-204.5z" fill="#59626d"/>
 <text x="536.5" y="64" font-size="18" font-weight="600" fill="#f0f6fc">36.6 %</text>
-<text x="306" y="101" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">This network, after copying</text>
+<text x="306" y="101" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">This model, after copying</text>
 <path d="M318 84h299.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-299.0z" fill="#338ced"/>
 <text x="631.0" y="102" font-size="18" font-weight="600" fill="#f0f6fc">53.2 %</text>
 <text x="306" y="139" text-anchor="end" font-size="16" font-weight="400" fill="#f0f6fc">After 450,488 battles of its own</text>
